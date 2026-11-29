@@ -30,6 +30,7 @@ ap.add_argument("--sim", choices=["minilm", "exact"], default="minilm")
 ap.add_argument("--model", default="sentence-transformers/all-MiniLM-L6-v2")
 ap.add_argument("--theta", default="0.5,0.6,0.7,0.8,0.9"); ap.add_argument("--main-theta", type=float, default=0.7)
 ap.add_argument("--fields", default="name,vars,strings,comments,caller,inlined")
+ap.add_argument("--soft-prio", action="store_true", help="bonus: tang uu tien 2 cho ham co lop khop chinh xac, tang 1 cho lop co >=2 tu va TAT CA tu cua ten lop nam trong mo ta");
 ap.add_argument("--no-priority", action="store_true"); ap.add_argument("--fallback", choices=["full", "none"], default="full")
 ap.add_argument("--ties", choices=["pessimistic", "average", "optimistic"], default="pessimistic")
 ap.add_argument("--common", action="store_true", help="chi danh gia tren CVE co mat o MOI phuong phap")
@@ -200,6 +201,12 @@ for r in rows:
     gset, tier = (exact, "exact") if exact else (loose, "relaxed") if loose else ([], "none")
     cands = class_cands(r["description"])
     prio = np.array([(f["cls"] in cands) or (pathlib.Path(f["file"]).stem in cands) for f in fs], dtype=np.int8)
+    if a.soft_prio:
+        dst = {stem(w) for w in words(r["description"])}
+        prio = prio * 2
+        for i, f in enumerate(fs):
+            if prio[i] == 0 and len(f["clsT"]) >= 2 and all(stem(w) in dst for w in f["clsT"]):
+                prio[i] = 1
     if a.no_priority:
         prio[:] = 0
     for mname, mdata in methods.items():
@@ -219,7 +226,7 @@ for r in rows:
         for th in THETAS:
             score = np.round((W[:, None] * B * (B > th)).sum(0), 6) if ents else np.zeros(nf)
             rk = rank_of(prio, score, gset, a.ties) if gset else None
-            res.append((mname, th, r["cve"], tier, rk, int(prio[gset].max()) if gset else 0, int(prio.sum()), float(score[gset].max()) if gset else 0.0))
+            res.append((mname, th, r["cve"], tier, rk, int(prio[gset].max()) if gset else 0, int((prio > 0).sum()), float(score[gset].max()) if gset else 0.0))
 
 # ---------- bao cao ----------
 with open(out / f"ranks_{a.tag}.csv", "w", newline="", encoding="utf-8") as f:
