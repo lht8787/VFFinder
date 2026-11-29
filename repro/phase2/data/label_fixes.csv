@@ -1,0 +1,13 @@
+sheet,cve,field,new,reason
+indep,CVE-2017-9804,av_gold,None,AV khong dung sau via/by/using/through/leveraging (quy tac cu phap thong nhat voi bo ra soat)
+indep,CVE-2018-1273,av_gold,None,AV khong dung sau via/by/using/through/leveraging (quy tac cu phap thong nhat voi bo ra soat)
+indep,CVE-2019-10094,av_gold,None,AV khong dung sau via/by/using/through/leveraging (quy tac cu phap thong nhat voi bo ra soat)
+indep,CVE-2019-10219,av_gold,None,AV khong dung sau via/by/using/through/leveraging (quy tac cu phap thong nhat voi bo ra soat)
+indep,CVE-2020-1926,av_gold,None,AV khong dung sau via/by/using/through/leveraging (quy tac cu phap thong nhat voi bo ra soat)
+indep,CVE-2020-1953,av_gold,None,AV khong dung sau via/by/using/through/leveraging (quy tac cu phap thong nhat voi bo ra soat)
+indep,CVE-2022-42889,av_gold,None,AV khong dung sau via/by/using/through/leveraging (quy tac cu phap thong nhat voi bo ra soat)
+draft,CVE-2016-8738,av_gold,vectors related to improper action name clean up,bo 'special URL': khong dung sau tu khoa phuong thuc
+draft,CVE-2017-15717,av_gold,None,AV khong dung sau via/by/using/through/leveraging
+draft,CVE-2020-15250,rc_gold,None,RC la mo ta co che (khong co due to / cum dong tu hanh vi sai) nhu CVE-2018-1261
+indep,CVE-2016-3094,rc_gold,None,RC la he qua cua yeu cau tao san (nhu 'results in')
+indep,CVE-2022-42889,rc_gold,None,RC chua 'could result in': he qua

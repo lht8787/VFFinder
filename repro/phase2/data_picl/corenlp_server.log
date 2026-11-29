@@ -1,0 +1,125 @@
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+VPV allows remote ATTACKER to cause a VT (resource consumption) via a large value in the size parameter to auth/qrcode, related to QR code generation.
+A URL parameter VT was found in the back-channel ticket validation step of the CAS protocol in VPV, .NET CAS Client before 1.0.2, and phpCAS before 1.3.3 that allow remote ATTACKER to inject arbitrary web script or HTML via the (1) service parameter to COMP or (2) pgtUrl parameter to validation/Cas20ServiceTicketValidator.java.
+The LDAP implementation in COMP in VPV, as used in IBM InfoSphere BigInsights 3.0, 3.0.0.1, and 3.0.0.2 and other products, mishandles simple unauthenticated and anonymous bind configurations, which allows remote ATTACKER to VT authentication via a crafted LDAP request.
+The default exclude patterns (excludeParams) in VPV allow remote ATTACKER to "compromise internal state of an application" via unspecified vectors.
+VT in COMP in VPV allows remote authenticated users to bypass intended SecurityManager restrictions and list a parent directory via a /.. (slash dot dot) in a pathname used by a web application in a getResource, getResourceAsStream, or getResourcePaths call, as demonstrated by the $CATALINA_BASE/webapps directory.
+The SAML Web SSO module in VPV allows remote authenticated users to VT authentication via a crafted SAML response with a valid signed assertion, related to a "wrapping attack."
+COMP in VPV ignores the http.socket.timeout configuration setting during an SSL handshake, which allows remote ATTACKER to cause a VT (HTTPS call hang) via unspecified vectors.
+The EjbObjectInputStream class in VPV allows remote ATTACKER to execute arbitrary code via a crafted serialized object.
+VPV, when Dynamic Method Invocation is enabled, allow remote ATTACKER to execute arbitrary code via method: prefix, related to chained expressions.
+COMP in VPV, when the broker is configured to allow plaintext passwords, allows remote ATTACKER to cause a VT (broker termination) via a crafted authentication attempt, which triggers an uncaught exception.
+In the VT Protection API module VPV in Apache Sling, the encoding done by the XSSAPI.encodeForJSString() method is not restrictive enough and for some input patterns allows script tags to pass through unencoded, leading to potential XSS vulnerabilities.
+In the VT Protection API module VPV in Apache Sling, the method XSS.getValidXML() uses an insecure SAX parser to validate the input string, which allows for XXE attacks in all scripts which use this method to validate user input, potentially allowing an ATTACKER to read sensitive data on the filesystem, perform same-site-request-forgery (SSRF), port-scanning behind the firewall or DoS the application.
+VPV allows ATTACKER to VT intended servlet filters and gain access by leveraging use of a non-root servlet context path.
+In VPV, if an application allows entering a URL in a form field and the built-in URLValidator is used, it is possible to prepare a special URL which will be used to overload server process when performing validation of the URL.CVE-2016-4436:Apache Struts 2 before 2.3.29 and 2.5.x before 2.5.1 allow ATTACKER to have unspecified impact via vectors related to improper action name clean up.
+VPV is vulnerable to VT because it does not correctly process the contents of double quoted strings.
+A flaw in the COMP#isRedirectValid method in VPV allows an ATTACKER, through the Sling login form, to trick a victim to send over their credentials.
+A flaw in the way URLs are escaped and encoded in the org.apache.sling.VT.impl.XSSAPIImpl#getValidHref and org.apache.sling.xss.impl.XSSFilterImpl#isValidHref allows special crafted URLs to pass as valid, although they carry XSS payloads.
+The affected versions are VPV, Apache Sling XSS Protection API Compat 1.1.0 and Apache Sling XSS Protection API 2.0.0.
+parseObject in VPV, as used in FastjsonEngine in Pippo 1.11.0 and other products, allows remote ATTACKER to execute arbitrary code via a crafted JSON request, as demonstrated by a crafted rmi:// URI in the dataSourceName field of HTTP POST data to the Pippo /json URI, which is mishandled in COMP.
+VPV, when a certain denyTypes workaround is not used, mishandles attempts to create an instance of the primitive type 'void' during unmarshalling, leading to a remote application crash, as demonstrated by an xstream.fromXML("<void/>") call.
+In VPV, if an application allows entering a URL in a form field and built-in URLValidator is used, it is possible to prepare a special URL which will be used to overload server process when performing validation of the URL.
+NOTE: this vulnerability exists because of an incomplete fix for S2-047 / CVE-2017-7672.
+inversoft VPV or prior to commit 0d94dcef0133d699f21d217e922564adbb83a227 contains an VT in JWTDecoder.decode that can result in a JWT that is decoded and thus implicitly validated even if it lacks a valid signature.
+This attack appear to be exploitable via an ATTACKER crafting a token with a valid header and body and then requests it to be validated.
+This vulnerability appears to have been fixed in 1.3.0 and later or after commit 0d94dcef0133d699f21d217e922564adbb83a227.
+UnboundID LDAP SDK version from commit 801111d8b5c732266a5dbd4b3bb0b6c7b94d7afb up to commit 8471904a02438c03965d21367890276bc25fa5a6, where the issue was reported and fixed contains an Incorrect VT in process function in SimpleBindRequest class doesn't check for empty password when running in synchronous mode.
+commit with applied fix https://github.com/pingidentity/ldapsdk/commit/8471904a02438c03965d21367890276bc25fa5a6#diff-f6cb23b459be1ec17df1da33760087fd that can result in Ability to impersonate any valid user.
+This attack appear to be exploitable via Providing valid username and empty password against servers that do not do additional validation as per https://tools.ietf.org/html/rfc4513#section-5.1.1.
+This vulnerability appears to have been fixed in after commit 8471904a02438c03965d21367890276bc25fa5a6.
+VPV contains a CWE-91: XML VT in Class: Element.
+Methods: addElement, addAttribute that can result in an ATTACKER tampering with XML documents through XML VT.
+This attack appear to be exploitable via an ATTACKER specifying attributes or elements in the XML document.
+This vulnerability appears to have been fixed in 2.1.1 or later.
+This affects VPV.
+CayenneModeler is a desktop GUI tool shipped with Apache Cayenne and intended for editing Cayenne ORM models stored as XML files.
+If an ATTACKER tricks a user of CayenneModeler into opening a malicious XML file, the ATTACKER will be able to instruct the XML parser built into CayenneModeler to transfer files from a local machine to a remote machine controlled by the ATTACKER.
+The cause of the issue is XML parser processing VT declarations included in XML.
+The vulnerability is addressed in Cayenne by disabling VT processing in all operations that require XML parsing.
+When reading a specially crafted ZIP archive, the read method of VPV to 1.17's ZipArchiveInputStream can fail to return the correct EOF indication after the end of the stream has been reached.
+When combined with a java.io.InputStreamReader this can lead to an infinite stream, which can be used to mount a VT against services that use Compress' zip package.
+COMP in VPV, as used in Apache Tika and other products, is affected by a VT due to an infinite loop when handling corrupt RAR files.
+VPV exposes an VT, which can be achieved using a specially crafted zip archive (affects other archives as well, bzip2, tar, xz, war, cpio, 7z) that holds path traversal filenames.
+So when the filename gets concatenated to the target extraction directory, the final path ends up outside of the target folder.
+Addresses partial fix in CVE-2018-1261.
+VPV, exposes an VT, that can be achieved using a specially crafted zip archive (affects other archives as well, bzip2, tar, xz, war, cpio, 7z), that holds path traversal filenames.
+VPV, and older unsupported versions, contain a property binder vulnerability caused by improper neutralization of special elements.
+An unauthenticated remote malicious user (or ATTACKER) can supply specially crafted request parameters against Spring Data REST backed HTTP resources or using Spring Data's projection-based request payload binding hat can lead to a VT.
+An issue was discovered in VPV.
+Many parameters to the /q URI can execute commands, including o, key, style, and yrange and y2range and their JSON input.
+The URL pattern of "" (the empty string) which exactly maps to the context root was not correctly handled in VPV when used as part of a security constraint definition.
+This caused the constraint to be ignored.
+It was, therefore, possible for unauthorised users to gain access to web application resources that should have been protected.
+Only security constraints with a URL pattern of the empty string were affected.
+VPV allows VT via a command to COMP because the XstreamEngine component does not use XStream's available protection mechanisms to restrict unmarshalling.
+VPV allows VT via ../ in an entry in a ZIP archive.
+This vulnerability in VPV relates to an VT expansion (XXE) in Solr config files (COMP, schema.xml, managed-schema).
+In addition, Xinclude functionality provided in these config files is also affected in a similar way.
+The vulnerability can be used as VT using file/ftp/http protocols in order to read arbitrary local files from the Solr server or the internal network.
+Users are advised to upgrade to either VPV or Solr 7.3.1 releases both of which address the vulnerability.
+Once upgrade is complete, no other steps are required.
+Those releases only allow external entities and Xincludes that refer to local files / zookeeper resources below the Solr instance directory (using Solr's ResourceLoader); usage of absolute URLs is denied.
+Keep in mind, that external entities and XInclude are explicitly supported to better structure config files in large installations.
+Before Solr 6 this was no problem, as config files were not accessible through the APIs.
+In VPV, unmarshalling corrupt MQTT frame can lead to broker Out of Memory exception making it unresponsive.
+A carefully crafted package/compressed file that, when unzipped/uncompressed yields the same file (a quine), causes a StackOverflowError in COMP in VPV.
+Apache Tika users should upgrade VPV or later.
+A vulnerability was found in Hibernate-Validator.
+The SafeHtml validator annotation fails to properly sanitize payloads consisting of potentially malicious code in HTML comments and instructions.
+This vulnerability can result in an VT.
+The file name encoding algorithm used internally in VPV can get into an infinite loop when faced with specially crafted inputs.
+This can lead to a VT if an ATTACKER can choose the file names inside of an archive created by Compress.
+In VPV, when using the tool XSSFExportToXml to convert user-provided Microsoft Excel documents, a specially crafted document can allow an ATTACKER to read files from the local filesystem or from internal network resources via VT Processing.
+Similar to CVE-2020-1956, Kylin has one more restful API which concatenates the API inputs into OS commands and then executes them on the server; while the reported API misses necessary VT, which causes the hackers to have the possibility to execute OS command remotely.
+Users of all previous versions after 2.3 should upgrade to 3.1.0.
+In VPV, the test rule TemporaryFolder contains a local VT.
+On Unix like systems, the system's temporary directory is shared between all users on that system.
+Because of this, when files and directories are written into this directory they are, by default, readable by other users on that same system.
+This vulnerability does not allow other users to overwrite the contents of these directories or files.
+This is purely an VT.
+This vulnerability impacts you if the JUnit tests write sensitive information, like API keys or passwords, into the temporary folder, and the JUnit tests execute in an environment where the OS has other untrusted users.
+Because certain JDK file system APIs were only added in VPV, this this fix is dependent upon the version of the JDK you are using.
+For VPV and higher users: this vulnerability is fixed in 4.13.1.
+For VPV and lower users: no patch is available, you must use the workaround below.
+If you are unable to patch, or are stuck running on VPV, specifying the `java.io.tmpdir` system environment variable to a directory that is exclusively owned by the executing user will fix this vulnerability.
+For more information, including an example of vulnerable code, see the referenced GitHub Security Advisory.
+A flaw was found in all resteasy 3.x.x versions prior to 3.12.0.Final and all resteasy 4.x.x versions prior to 4.6.0.Final, where an VT results in returning an illegal header that integrates into the server's response.
+This flaw may result in an VT, which leads to unexpected behavior when the HTTP response is constructed.
+Apache Hive cookie signature verification used a non constant time comparison which is known to be vulnerable to timing attacks.
+This could allow recovery of another users cookie signature.
+The issue was addressed in VPV
+Apache Commons Configuration uses a third-party library to parse YAML files which by default allows the instantiation of classes if the YAML includes special statements.
+VPV did not change the default settings of this library.
+So if a YAML file was loaded from an untrusted source, it could therefore load and execute code out of the control of the host application.
+VPV, when using Apache Shiro with Spring dynamic controllers, a specially crafted request may cause an VT.
+VPV is vulnerable to VT.The vulnerability may allow a remote ATTACKER to run arbitrary shell commands only by manipulating the processed input stream.
+Only users who rely on blocklists are affected.
+Anyone using XStream's Security Framework allowlist is not affected.
+The linked advisory provides code workarounds for users who cannot upgrade.
+The issue is fixed in VPV.
+A flaw was found in the COMP in VPV and after.
+This flaw allows a malicious pod/container to cause applications using the fabric8 kubernetes-client `copy` command to extract files outside the working path.
+The highest threat from this vulnerability is to integrity and system availability.
+This has been fixed in kubernetes-client-4.13.2 kubernetes-client-5.0.2 kubernetes-client-4.11.2 kubernetes-client-4.7.2
+VPV may emit closing SCRIPT tags and CDATA section delimiters for crafted input.
+This allows an ATTACKER to inject arbitrary HTML or XML into embedding documents.
+COMP in the OpenID Connect server implementation for VPV contains a Mass Assignment (aka Autobinding) vulnerability.
+This arises due to unsafe usage of the @ModelAttribute annotation during the OAuth authorization flow, in which HTTP request parameters affect an authorizationRequest.
+In VPV, the default compliance mode allows requests with URIs that contain . or .. segments to access protected resources within the WEB-INF directory.
+For example a request to /context/./WEB-INF/web.xml can retrieve the web.xml file.
+This can reveal sensitive information regarding the implementation of a web application.
+Non-constant-time comparison of VT tokens in UIDL request handler in VPV (Vaadin 10.0.0 through 10.0.16), 1.1.0 prior to 2.0.0 (Vaadin 11 prior to 14), 2.0.0 through 2.4.6 (Vaadin 14.0.0 through 14.4.6), 3.0.0 prior to 5.0.0 (Vaadin 15 prior to 18), and 5.0.0 through 5.0.2 (Vaadin 18.0.0 through 18.0.5) allows ATTACKER to guess a security token via timing attack.
+Unsafe validation RegEx in COMP in VPV (Vaadin versions 8.0.0 through 8.12.4) allows ATTACKER to cause VT by submitting malicious email addresses.
+A vulnerability was discovered in the COMP in VPV which causes a VT via a crafted web request.
+The org.h2.util.JdbcUtils.getConnection method of the H2 database takes as parameters the class name of the driver and URL of the database.
+An ATTACKER may pass a JNDI driver name and a URL leading to a LDAP or RMI servers, causing VT.
+This can be exploited through various attack vectors, most notably through the H2 Console which leads to unauthenticated VT.
+Apache Commons Text performs variable interpolation, allowing properties to be dynamically evaluated and expanded.
+The standard format for interpolation is "${prefix:name}", where "prefix" is used to locate an instance of org.apache.commons.text.lookup.StringLookup that performs the interpolation.
+Starting with VPV and continuing through 1.9, the set of default Lookup instances included interpolators that could result in VT or contact with remote servers.
+These lookups are: - "script" - execute expressions using the JVM script execution engine (javax.script) - "dns" - resolve dns records - "url" - load values from urls, including from remote servers Applications using the interpolation defaults in the affected versions may be vulnerable to VT or unintentional contact with remote servers if untrusted configuration values are used.
+Users are recommended to upgrade to VPV, which disables the problematic interpolators by default.
+A stack overflow in the COMP of VPV allows ATTACKER to cause a VT via crafted JSON or XML data.

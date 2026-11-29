@@ -1,0 +1,49 @@
+Nhan vang: 60 CVE  (doc lap: 20, ra soat tu nhap: 40)
+
+=== DirectNoHint | TAT CA nhan vang ===
+         n   Coverage          [CI95]     JSI          [CI95]   Length  GoldLen
+AV      33       0.94 [0.85,1.00]    0.33 [0.24,0.41]     31.5      6.0
+RC      27       0.30 [0.15,0.48]    0.43 [0.34,0.53]     19.7     10.3
+AVG              0.62                    0.38                     25.6
+CVE nhan vang RONG: AV 27 (mo hinh cung tra rong: 0) | RC 33 (mo hinh cung tra rong: 2)
+
+=== DirectNoHint | chi 20 nhan DOC LAP cua ban ===
+         n   Coverage          [CI95]     JSI          [CI95]   Length  GoldLen
+AV      10       1.00 [1.00,1.00]    0.36 [0.24,0.52]     25.2      5.8
+RC      13       0.31 [0.08,0.62]    0.48 [0.39,0.59]     20.0     10.9
+AVG              0.65                    0.42                     22.6
+CVE nhan vang RONG: AV 10 (mo hinh cung tra rong: 0) | RC 7 (mo hinh cung tra rong: 0)
+
+=== DirectNoHint | chi nhan ra soat tu nhap ===
+         n   Coverage          [CI95]     JSI          [CI95]   Length  GoldLen
+AV      23       0.91 [0.78,1.00]    0.31 [0.21,0.42]     34.2      6.0
+RC      14       0.29 [0.07,0.50]    0.39 [0.25,0.53]     19.5      9.6
+AVG              0.60                    0.35                     26.9
+CVE nhan vang RONG: AV 17 (mo hinh cung tra rong: 0) | RC 26 (mo hinh cung tra rong: 2)
+
+=== DirectHint | TAT CA nhan vang ===
+         n   Coverage          [CI95]     JSI          [CI95]   Length  GoldLen
+AV      33       0.88 [0.76,0.97]    0.68 [0.55,0.81]     10.5      6.0
+RC      27       0.74 [0.56,0.89]    0.65 [0.53,0.77]     10.7     10.3
+AVG              0.81                    0.67                     10.6
+CVE nhan vang RONG: AV 27 (mo hinh cung tra rong: 8) | RC 33 (mo hinh cung tra rong: 17)
+
+=== DirectHint | chi 20 nhan DOC LAP cua ban ===
+         n   Coverage          [CI95]     JSI          [CI95]   Length  GoldLen
+AV      10       0.80 [0.50,1.00]    0.72 [0.45,0.95]      5.8      5.8
+RC      13       0.77 [0.54,1.00]    0.70 [0.53,0.85]     11.8     10.9
+AVG              0.78                    0.71                      8.8
+CVE nhan vang RONG: AV 10 (mo hinh cung tra rong: 4) | RC 7 (mo hinh cung tra rong: 3)
+
+=== DirectHint | chi nhan ra soat tu nhap ===
+         n   Coverage          [CI95]     JSI          [CI95]   Length  GoldLen
+AV      23       0.91 [0.78,1.00]    0.67 [0.52,0.81]     12.5      6.0
+RC      14       0.71 [0.50,0.93]    0.60 [0.40,0.81]      9.7      9.6
+AVG              0.81                    0.64                     11.1
+CVE nhan vang RONG: AV 17 (mo hinh cung tra rong: 4) | RC 26 (mo hinh cung tra rong: 14)
+
+--- Tham chieu Table 1 cua paper (Coverage AV RC AVG | Length AV RC AVG | JSI AV RC AVG) ---
+Direct (paper)   0.47 0.35 0.41 | 41.2 52.5 46.0 | 0.41 0.29 0.35
+S-ICL (paper)    0.58 0.55 0.56 | 31.4 35.7 33.5 | 0.56 0.53 0.54
+P-ICL (paper)    0.60 0.58 0.59 | 30.5 35.6 33.0 | 0.60 0.57 0.58
+Luu y: cac cot cua ban va cua paper KHONG so sanh truc tiep duoc (khac mo hinh, khac tap nhan, khac do dai nhan vang).

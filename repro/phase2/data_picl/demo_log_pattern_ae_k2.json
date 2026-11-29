@@ -1,0 +1,2178 @@
+[
+ {
+  "cve": "CVE-2009-1523",
+  "sentence": "Directory traversal vulnerability in the HTTP server in Mort Bay Jetty 5.1.14, 6.x before 6.1.17, and 7.x through 7.0.0.M2 allows remote attackers to access arbitrary files via directory traversal sequences in the URI.",
+  "pattern": "VT COMP VPV ATTACKER NP NP NP",
+  "demos": [
+   "CVE-2018-18240",
+   "CVE-2019-12402"
+  ],
+  "demo_patterns": [
+   "VPV VT NP COMP NP NP NP",
+   "NP VT ATTACKER NP NP NP"
+  ],
+  "sims": [
+   0.96,
+   0.969
+  ]
+ },
+ {
+  "cve": "CVE-2012-6092",
+  "sentence": "Multiple cross-site scripting (XSS) vulnerabilities in the web demos in Apache ActiveMQ before 5.8.0 allow remote attackers to inject arbitrary web script or HTML via (1) the refresh parameter to PortfolioPublishServlet.java (aka demo/portfolioPublish or Market Data Publisher), or vectors involving (2) debug logs or (3) subscribe messages in webapp/websocket/chat.js.",
+  "pattern": "VT NP VPV ATTACKER NP NP NP COMP NP NP NP VP NP NP LST NP NP",
+  "demos": [
+   "CVE-2018-8010",
+   "CVE-2014-4172"
+  ],
+  "demo_patterns": [
+   "NP VT NP NP NP NP",
+   "VT NP NP VPV NP NP NP NP WHNP ATTACKER NP NP COMP LST NP NP"
+  ],
+  "sims": [
+   0.986,
+   0.987
+  ]
+ },
+ {
+  "cve": "CVE-2012-6092",
+  "sentence": "NOTE: AMQ-4124 is covered by CVE-2012-6551.",
+  "pattern": "NP NP NP",
+  "demos": [
+   "CVE-2018-1263",
+   "CVE-2020-1926"
+  ],
+  "demo_patterns": [
+   "NP NP NP",
+   "NP NP NP"
+  ],
+  "sims": [
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2013-2067",
+  "sentence": "java/org/apache/catalina/authenticator/FormAuthenticator.java in the form authentication feature in Apache Tomcat 6.0.21 through 6.0.36 and 7.x before 7.0.33 does not properly handle the relationships between authentication requirements and sessions, which allows remote attackers to inject a request into a session by sending this request during completion of the login form, a variant of a session fixation attack.",
+  "pattern": "COMP NP VPV ADVP NP NP WHNP ATTACKER NP NP NP NP NP NP NP",
+  "demos": [
+   "CVE-2021-31404",
+   "CVE-2017-18349"
+  ],
+  "demo_patterns": [
+   "NP VT NP VPV NP NP NP NP NP NP QP NP NP NP NP NP NP QP NP NP ATTACKER NP NP",
+   "NP VPV NP NP NP ATTACKER NP NP NP NP NP NP NP WHNP COMP"
+  ],
+  "sims": [
+   0.99,
+   0.992
+  ]
+ },
+ {
+  "cve": "CVE-2014-0034",
+  "sentence": "The SecurityTokenService (STS) in Apache CXF before 2.6.12 and 2.7.x before 2.7.9 does not properly validate SAML tokens when caching is enabled, which allows remote attackers to gain access via an invalid SAML token.",
+  "pattern": "NP NP VPV ADVP NP WHADVP NP VP WHNP ATTACKER NP NP",
+  "demos": [
+   "CVE-2020-15250",
+   "CVE-2018-1304"
+  ],
+  "demo_patterns": [
+   "NP NP VPV NP NP WHNP ADVP NP NP",
+   "NP NP WHNP ADVP NP ADVP VPV WHADVP NP NP"
+  ],
+  "sims": [
+   0.951,
+   0.96
+  ]
+ },
+ {
+  "cve": "CVE-2014-3651",
+  "sentence": "JBoss KeyCloak before 1.0.3.Final allows remote attackers to cause a denial of service (resource consumption) via a large value in the size parameter to auth/qrcode, related to QR code generation.",
+  "pattern": "VPV ATTACKER VT NP NP NP NP NP",
+  "demos": [
+   "CVE-2018-8010",
+   "CVE-2016-6802"
+  ],
+  "demo_patterns": [
+   "NP VT NP NP NP NP",
+   "VPV ATTACKER VT NP NP NP NP"
+  ],
+  "sims": [
+   0.983,
+   0.997
+  ]
+ },
+ {
+  "cve": "CVE-2014-4172",
+  "sentence": "A URL parameter injection vulnerability was found in the back-channel ticket validation step of the CAS protocol in Jasig Java CAS Client before 3.3.2, .NET CAS Client before 1.0.2, and phpCAS before 1.3.3 that allow remote attackers to inject arbitrary web script or HTML via the (1) service parameter to validation/AbstractUrlBasedTicketValidator.java or (2) pgtUrl parameter to validation/Cas20ServiceTicketValidator.java.",
+  "pattern": "VT NP NP VPV NP NP NP NP WHNP ATTACKER NP NP COMP LST NP NP",
+  "demos": [
+   "CVE-2018-8010",
+   "CVE-2012-6092"
+  ],
+  "demo_patterns": [
+   "NP VT NP NP NP NP",
+   "VT NP VPV ATTACKER NP NP NP COMP NP NP NP VP NP NP LST NP NP"
+  ],
+  "sims": [
+   0.986,
+   0.987
+  ]
+ },
+ {
+  "cve": "CVE-2015-1772",
+  "sentence": "The LDAP implementation in hiveServer2 in Apache Hive before 1.0.1 and 1.1.x before 1.1.1, as used in IBM InfoSphere BigInsights 3.0, 3.0.0.1, and 3.0.0.2 and other products, mishandles simple unauthenticated and anonymous bind configurations, which allows remote attackers to bypass authentication via a crafted LDAP request.",
+  "pattern": "NP COMP VPV NP NP NP NP ADJP WHNP ATTACKER VT NP",
+  "demos": [
+   "CVE-2015-5262",
+   "CVE-2014-4172"
+  ],
+  "demo_patterns": [
+   "COMP VPV NP NP WHNP ATTACKER VT NP NP",
+   "VT NP NP VPV NP NP NP NP WHNP ATTACKER NP NP COMP LST NP NP"
+  ],
+  "sims": [
+   0.959,
+   0.962
+  ]
+ },
+ {
+  "cve": "CVE-2015-1831",
+  "sentence": "The default exclude patterns (excludeParams) in Apache Struts 2.3.20 allow remote attackers to \"compromise internal state of an application\" via unspecified vectors.",
+  "pattern": "NP NP NP VPV ATTACKER NP NP NP",
+  "demos": [
+   "CVE-2012-6092",
+   "CVE-2020-1926"
+  ],
+  "demo_patterns": [
+   "NP NP NP",
+   "NP NP NP"
+  ],
+  "sims": [
+   0.989,
+   0.989
+  ]
+ },
+ {
+  "cve": "CVE-2015-5174",
+  "sentence": "Directory traversal vulnerability in RequestUtil.java in Apache Tomcat 6.x before 6.0.45, 7.x before 7.0.65, and 8.x before 8.0.27 allows remote authenticated users to bypass intended SecurityManager restrictions and list a parent directory via a /.. (slash dot dot) in a pathname used by a web application in a getResource, getResourceAsStream, or getResourcePaths call, as demonstrated by the $CATALINA_BASE/webapps directory.",
+  "pattern": "VT COMP VPV NP NP NP NP NP NP X NP NP NP NP NP NP VP NP",
+  "demos": [
+   "CVE-2022-42889",
+   "CVE-2021-31404"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP NP NP NP NP NP NP NP NP NP VT NP NP NP VP",
+   "NP VT NP VPV NP NP NP NP NP NP QP NP NP NP NP NP NP QP NP NP ATTACKER NP NP"
+  ],
+  "sims": [
+   0.991,
+   0.992
+  ]
+ },
+ {
+  "cve": "CVE-2015-5253",
+  "sentence": "The SAML Web SSO module in Apache CXF before 2.7.18, 3.0.x before 3.0.7, and 3.1.x before 3.1.3 allows remote authenticated users to bypass authentication via a crafted SAML response with a valid signed assertion, related to a \"wrapping attack.\"",
+  "pattern": "NP VPV NP VT NP NP NP",
+  "demos": [
+   "CVE-2018-11758",
+   "CVE-2018-1000632"
+  ],
+  "demo_patterns": [
+   "NP NP VT NP",
+   "VPV NP VT NP NP"
+  ],
+  "sims": [
+   0.973,
+   0.975
+  ]
+ },
+ {
+  "cve": "CVE-2015-5262",
+  "sentence": "http/conn/ssl/SSLConnectionSocketFactory.java in Apache HttpComponents HttpClient before 4.3.6 ignores the http.socket.timeout configuration setting during an SSL handshake, which allows remote attackers to cause a denial of service (HTTPS call hang) via unspecified vectors.",
+  "pattern": "COMP VPV NP NP WHNP ATTACKER VT NP NP",
+  "demos": [
+   "CVE-2016-3094",
+   "CVE-2015-1772"
+  ],
+  "demo_patterns": [
+   "COMP VPV WHADVP NP NP ATTACKER VT NP NP WHNP NP",
+   "NP COMP VPV NP NP NP NP ADJP WHNP ATTACKER VT NP"
+  ],
+  "sims": [
+   0.958,
+   0.959
+  ]
+ },
+ {
+  "cve": "CVE-2016-0779",
+  "sentence": "The EjbObjectInputStream class in Apache TomEE before 1.7.4 and 7.x before 7.0.0-M3 allows remote attackers to execute arbitrary code via a crafted serialized object.",
+  "pattern": "NP VPV ATTACKER NP ADJP",
+  "demos": [
+   "CVE-2018-12972",
+   "CVE-2019-10094"
+  ],
+  "demo_patterns": [
+   "NP VPV",
+   "NP VPV ADVP"
+  ],
+  "sims": [
+   0.888,
+   0.924
+  ]
+ },
+ {
+  "cve": "CVE-2016-3081",
+  "sentence": "Apache Struts 2.3.19 to 2.3.20.2, 2.3.21 to 2.3.24.1, and 2.3.25 to 2.3.28, when Dynamic Method Invocation is enabled, allow remote attackers to execute arbitrary code via method: prefix, related to chained expressions.",
+  "pattern": "VPV WHADVP NP VP ATTACKER NP NP NP NP",
+  "demos": [
+   "CVE-2013-2067",
+   "CVE-2014-3651"
+  ],
+  "demo_patterns": [
+   "COMP NP VPV ADVP NP NP WHNP ATTACKER NP NP NP NP NP NP NP",
+   "VPV ATTACKER VT NP NP NP NP NP"
+  ],
+  "sims": [
+   0.976,
+   0.977
+  ]
+ },
+ {
+  "cve": "CVE-2016-3094",
+  "sentence": "PlainSaslServer.java in Apache Qpid Java before 6.0.3, when the broker is configured to allow plaintext passwords, allows remote attackers to cause a denial of service (broker termination) via a crafted authentication attempt, which triggers an uncaught exception.",
+  "pattern": "COMP VPV WHADVP NP NP ATTACKER VT NP NP WHNP NP",
+  "demos": [
+   "CVE-2018-11771",
+   "CVE-2015-5262"
+  ],
+  "demo_patterns": [
+   "WHADVP NP NP NP WHNP VT NP WHNP NP",
+   "COMP VPV NP NP WHNP ATTACKER VT NP NP"
+  ],
+  "sims": [
+   0.945,
+   0.958
+  ]
+ },
+ {
+  "cve": "CVE-2016-5394",
+  "sentence": "In the XSS Protection API module before 1.0.12 in Apache Sling, the encoding done by the XSSAPI.encodeForJSString() method is not restrictive enough and for some input patterns allows script tags to pass through unencoded, leading to potential XSS vulnerabilities.",
+  "pattern": "VT VPV NP NP NP ADJP NP NP NP ADJP NP",
+  "demos": [
+   "CVE-2016-8738",
+   "CVE-2019-0222"
+  ],
+  "demo_patterns": [
+   "VPV NP NP NP ADJP VP NP NP WHNP NP WHADVP NP NP NP NP NP NP ATTACKER NP NP NP ADJP",
+   "VPV NP NP NP NP ADJP"
+  ],
+  "sims": [
+   0.959,
+   0.971
+  ]
+ },
+ {
+  "cve": "CVE-2016-6798",
+  "sentence": "In the XSS Protection API module before 1.0.12 in Apache Sling, the method XSS.getValidXML() uses an insecure SAX parser to validate the input string, which allows for XXE attacks in all scripts which use this method to validate user input, potentially allowing an attacker to read sensitive data on the filesystem, perform same-site-request-forgery (SSRF), port-scanning behind the firewall or DoS the application.",
+  "pattern": "VT VPV NP NP NP ADJP NP WHNP NP NP WHNP NP NP ADVP ATTACKER NP NP NP NP NP NP NP",
+  "demos": [
+   "CVE-2020-1695",
+   "CVE-2016-8738"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP NP NP NP WHADVP VT NP WHNP NP",
+   "VPV NP NP NP ADJP VP NP NP WHNP NP WHADVP NP NP NP NP NP NP ATTACKER NP NP NP ADJP"
+  ],
+  "sims": [
+   0.989,
+   0.993
+  ]
+ },
+ {
+  "cve": "CVE-2016-6802",
+  "sentence": "Apache Shiro before 1.3.2 allows attackers to bypass intended servlet filters and gain access by leveraging use of a non-root servlet context path.",
+  "pattern": "VPV ATTACKER VT NP NP NP NP",
+  "demos": [
+   "CVE-2018-8010",
+   "CVE-2014-3651"
+  ],
+  "demo_patterns": [
+   "NP VT NP NP NP NP",
+   "VPV ATTACKER VT NP NP NP NP NP"
+  ],
+  "sims": [
+   0.978,
+   0.997
+  ]
+ },
+ {
+  "cve": "CVE-2016-8738",
+  "sentence": "In Apache Struts 2.5 through 2.5.5, if an application allows entering a URL in a form field and the built-in URLValidator is used, it is possible to prepare a special URL which will be used to overload server process when performing validation of the URL.CVE-2016-4436:Apache Struts 2 before 2.3.29 and 2.5.x before 2.5.1 allow attackers to have unspecified impact via vectors related to improper action name clean up.",
+  "pattern": "VPV NP NP NP ADJP VP NP NP WHNP NP WHADVP NP NP NP NP NP NP ATTACKER NP NP NP ADJP",
+  "demos": [
+   "CVE-2017-7957",
+   "CVE-2016-6798"
+  ],
+  "demo_patterns": [
+   "VPV WHADVP NP VP NP NP NP NP NP NP NP NP",
+   "VT VPV NP NP NP ADJP NP WHNP NP NP WHNP NP NP ADVP ATTACKER NP NP NP NP NP NP NP"
+  ],
+  "sims": [
+   0.991,
+   0.993
+  ]
+ },
+ {
+  "cve": "CVE-2017-1000487",
+  "sentence": "Plexus-utils before 3.0.16 is vulnerable to command injection because it does not correctly process the contents of double quoted strings.",
+  "pattern": "VPV VT NP ADVP NP NP",
+  "demos": [
+   "CVE-2020-26217",
+   "CVE-2018-20227"
+  ],
+  "demo_patterns": [
+   "VPV NP ATTACKER NP ADVP NP",
+   "VPV VT NP NP"
+  ],
+  "sims": [
+   0.933,
+   0.95
+  ]
+ },
+ {
+  "cve": "CVE-2017-15700",
+  "sentence": "A flaw in the org.apache.sling.auth.core.AuthUtil#isRedirectValid method in Apache Sling Authentication Service 1.4.0 allows an attacker, through the Sling login form, to trick a victim to send over their credentials.",
+  "pattern": "NP COMP VPV ATTACKER NP NP PRT NP",
+  "demos": [
+   "CVE-2018-8010",
+   "CVE-2022-45688"
+  ],
+  "demo_patterns": [
+   "NP VPV VT NP NP COMP NP NP",
+   "NP COMP VPV ATTACKER VT NP NP"
+  ],
+  "sims": [
+   0.938,
+   0.948
+  ]
+ },
+ {
+  "cve": "CVE-2017-15717",
+  "sentence": "A flaw in the way URLs are escaped and encoded in the org.apache.sling.xss.impl.XSSAPIImpl#getValidHref and org.apache.sling.xss.impl.XSSFilterImpl#isValidHref allows special crafted URLs to pass as valid, although they carry XSS payloads.",
+  "pattern": "NP NP NP NP ADJP ADJP NP NP",
+  "demos": [
+   "CVE-2021-20218",
+   "CVE-2020-15250"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP NP",
+   "NP NP NP NP NP NP NP NP WHADVP NP NP"
+  ],
+  "sims": [
+   0.983,
+   0.983
+  ]
+ },
+ {
+  "cve": "CVE-2017-15717",
+  "sentence": "The affected versions are Apache Sling XSS Protection API 1.0.4 to 1.0.18, Apache Sling XSS Protection API Compat 1.1.0 and Apache Sling XSS Protection API 2.0.0.",
+  "pattern": "NP VPV NP NP",
+  "demos": [
+   "CVE-2020-1953",
+   "CVE-2015-5253"
+  ],
+  "demo_patterns": [
+   "VPV NP NP",
+   "NP VPV NP VT NP NP NP"
+  ],
+  "sims": [
+   0.952,
+   0.963
+  ]
+ },
+ {
+  "cve": "CVE-2017-18349",
+  "sentence": "parseObject in Fastjson before 1.2.25, as used in FastjsonEngine in Pippo 1.11.0 and other products, allows remote attackers to execute arbitrary code via a crafted JSON request, as demonstrated by a crafted rmi:// URI in the dataSourceName field of HTTP POST data to the Pippo /json URI, which is mishandled in AjaxApplication.java.",
+  "pattern": "NP VPV NP NP NP ATTACKER NP NP NP NP NP NP NP WHNP COMP",
+  "demos": [
+   "CVE-2013-2067",
+   "CVE-2021-31404"
+  ],
+  "demo_patterns": [
+   "COMP NP VPV ADVP NP NP WHNP ATTACKER NP NP NP NP NP NP NP",
+   "NP VT NP VPV NP NP NP NP NP NP QP NP NP NP NP NP NP QP NP NP ATTACKER NP NP"
+  ],
+  "sims": [
+   0.992,
+   0.996
+  ]
+ },
+ {
+  "cve": "CVE-2017-7957",
+  "sentence": "XStream through 1.4.9, when a certain denyTypes workaround is not used, mishandles attempts to create an instance of the primitive type 'void' during unmarshalling, leading to a remote application crash, as demonstrated by an xstream.fromXML(\"<void/>\") call.",
+  "pattern": "VPV WHADVP NP VP NP NP NP NP NP NP NP NP",
+  "demos": [
+   "CVE-2020-15250",
+   "CVE-2022-42889"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP NP NP NP NP WHADVP NP NP",
+   "NP NP NP NP NP NP NP NP NP NP NP NP NP VT NP NP NP VP"
+  ],
+  "sims": [
+   0.993,
+   0.994
+  ]
+ },
+ {
+  "cve": "CVE-2017-9804",
+  "sentence": "In Apache Struts 2.3.7 through 2.3.33 and 2.5 through 2.5.12, if an application allows entering a URL in a form field and built-in URLValidator is used, it is possible to prepare a special URL which will be used to overload server process when performing validation of the URL.",
+  "pattern": "VPV NP NP NP ADJP VP NP NP WHNP NP WHADVP NP NP",
+  "demos": [
+   "CVE-2021-28164",
+   "CVE-2016-8738"
+  ],
+  "demo_patterns": [
+   "VPV NP NP NP WHNP VP NP NP NP",
+   "VPV NP NP NP ADJP VP NP NP WHNP NP WHADVP NP NP NP NP NP NP ATTACKER NP NP NP ADJP"
+  ],
+  "sims": [
+   0.982,
+   0.988
+  ]
+ },
+ {
+  "cve": "CVE-2017-9804",
+  "sentence": "NOTE: this vulnerability exists because of an incomplete fix for S2-047 / CVE-2017-7672.",
+  "pattern": "NP NP NP NP",
+  "demos": [
+   "CVE-2020-15250",
+   "CVE-2021-28164"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP",
+   "NP NP NP NP"
+  ],
+  "sims": [
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2018-1000125",
+  "sentence": "inversoft prime-jwt version prior to version 1.3.0 or prior to commit 0d94dcef0133d699f21d217e922564adbb83a227 contains an input validation vulnerability in JWTDecoder.decode that can result in a JWT that is decoded and thus implicitly validated even if it lacks a valid signature.",
+  "pattern": "ADVP VPV PP NP VT NP WHNP NP WHNP VP ADVP ADVP NP NP",
+  "demos": [
+   "CVE-2018-11771",
+   "CVE-2016-3094"
+  ],
+  "demo_patterns": [
+   "WHADVP NP NP NP WHNP VT NP WHNP NP",
+   "COMP VPV WHADVP NP NP ATTACKER VT NP NP WHNP NP"
+  ],
+  "sims": [
+   0.885,
+   0.892
+  ]
+ },
+ {
+  "cve": "CVE-2018-1000125",
+  "sentence": "This attack appear to be exploitable via an attacker crafting a token with a valid header and body and then requests it to be validated.",
+  "pattern": "NP ATTACKER NP NP NP ADVP NP VP",
+  "demos": [
+   "CVE-2022-42889",
+   "CVE-2018-8010"
+  ],
+  "demo_patterns": [
+   "NP NP NP ADVP VP",
+   "NP NP NP ADVP NP"
+  ],
+  "sims": [
+   0.951,
+   0.965
+  ]
+ },
+ {
+  "cve": "CVE-2018-1000125",
+  "sentence": "This vulnerability appears to have been fixed in 1.3.0 and later or after commit 0d94dcef0133d699f21d217e922564adbb83a227.",
+  "pattern": "NP NP ADVP NP",
+  "demos": [
+   "CVE-2018-1000632",
+   "CVE-2018-8010"
+  ],
+  "demo_patterns": [
+   "NP NP ADVP",
+   "NP NP NP ADVP NP"
+  ],
+  "sims": [
+   0.971,
+   0.98
+  ]
+ },
+ {
+  "cve": "CVE-2018-1000134",
+  "sentence": "UnboundID LDAP SDK version from commit 801111d8b5c732266a5dbd4b3bb0b6c7b94d7afb up to commit 8471904a02438c03965d21367890276bc25fa5a6, where the issue was reported and fixed contains an Incorrect Access Control vulnerability in process function in SimpleBindRequest class doesn't check for empty password when running in synchronous mode.",
+  "pattern": "NP NP NP ADVP NP WHADVP NP VP VT NP NP NP WHADVP NP",
+  "demos": [
+   "CVE-2013-2067",
+   "CVE-2020-13925"
+  ],
+  "demo_patterns": [
+   "COMP NP VPV ADVP NP NP WHNP ATTACKER NP NP NP NP NP NP NP",
+   "NP NP QP WHNP NP NP ADVP NP NP NP VT WHNP NP NP ADVP"
+  ],
+  "sims": [
+   0.967,
+   0.974
+  ]
+ },
+ {
+  "cve": "CVE-2018-1000134",
+  "sentence": "commit with applied fix https://github.com/pingidentity/ldapsdk/commit/8471904a02438c03965d21367890276bc25fa5a6#diff-f6cb23b459be1ec17df1da33760087fd that can result in Ability to impersonate any valid user.",
+  "pattern": "NP WHNP NP NP",
+  "demos": [
+   "CVE-2021-42392",
+   "CVE-2020-1926"
+  ],
+  "demo_patterns": [
+   "NP NP NP WHNP NP",
+   "NP NP WHNP NP"
+  ],
+  "sims": [
+   0.965,
+   0.973
+  ]
+ },
+ {
+  "cve": "CVE-2018-1000134",
+  "sentence": "This attack appear to be exploitable via Providing valid username and empty password against servers that do not do additional validation as per https://tools.ietf.org/html/rfc4513#section-5.1.1.",
+  "pattern": "NP NP NP NP WHNP NP NP",
+  "demos": [
+   "CVE-2020-1953",
+   "CVE-2021-27582"
+  ],
+  "demo_patterns": [
+   "NP NP NP WHNP NP NP NP NP NP",
+   "NP NP NP NP WHNP NP NP"
+  ],
+  "sims": [
+   0.997,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2018-1000134",
+  "sentence": "This vulnerability appears to have been fixed in after commit 8471904a02438c03965d21367890276bc25fa5a6.",
+  "pattern": "NP NP",
+  "demos": [
+   "CVE-2019-10219",
+   "CVE-2019-10219"
+  ],
+  "demo_patterns": [
+   "NP NP",
+   "NP NP"
+  ],
+  "sims": [
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2018-1000632",
+  "sentence": "dom4j version prior to version 2.1.1 contains a CWE-91: XML Injection vulnerability in Class: Element.",
+  "pattern": "VPV NP VT NP NP",
+  "demos": [
+   "CVE-2018-20227",
+   "CVE-2015-5253"
+  ],
+  "demo_patterns": [
+   "VPV VT NP NP",
+   "NP VPV NP VT NP NP NP"
+  ],
+  "sims": [
+   0.972,
+   0.975
+  ]
+ },
+ {
+  "cve": "CVE-2018-1000632",
+  "sentence": "Methods: addElement, addAttribute that can result in an attacker tampering with XML documents through XML injection.",
+  "pattern": "NP NP NP WHNP ATTACKER NP NP",
+  "demos": [
+   "CVE-2018-1000134",
+   "CVE-2021-27582"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP WHNP NP NP",
+   "NP NP NP NP WHNP NP NP"
+  ],
+  "sims": [
+   0.984,
+   0.984
+  ]
+ },
+ {
+  "cve": "CVE-2018-1000632",
+  "sentence": "This attack appear to be exploitable via an attacker specifying attributes or elements in the XML document.",
+  "pattern": "NP ATTACKER NP NP",
+  "demos": [
+   "CVE-2019-12402",
+   "CVE-2021-23899"
+  ],
+  "demo_patterns": [
+   "NP VT ATTACKER NP NP NP",
+   "NP ATTACKER NP NP"
+  ],
+  "sims": [
+   0.962,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2018-1000632",
+  "sentence": "This vulnerability appears to have been fixed in 2.1.1 or later.",
+  "pattern": "NP NP ADVP",
+  "demos": [
+   "CVE-2018-8010",
+   "CVE-2018-1000125"
+  ],
+  "demo_patterns": [
+   "NP NP NP ADVP NP",
+   "NP NP ADVP NP"
+  ],
+  "sims": [
+   0.956,
+   0.971
+  ]
+ },
+ {
+  "cve": "CVE-2018-11758",
+  "sentence": "This affects Apache Cayenne 4.1.M1, 3.2.M1, 4.0.M2 to 4.0.M5, 4.0.B1, 4.0.B2, 4.0.RC1, 3.1, 3.1.1, 3.1.2.",
+  "pattern": "NP VPV",
+  "demos": [
+   "CVE-2018-12972",
+   "CVE-2020-1926"
+  ],
+  "demo_patterns": [
+   "NP VPV",
+   "NP VPV"
+  ],
+  "sims": [
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2018-11758",
+  "sentence": "CayenneModeler is a desktop GUI tool shipped with Apache Cayenne and intended for editing Cayenne ORM models stored as XML files.",
+  "pattern": "NP NP NP NP NP",
+  "demos": [
+   "CVE-2021-20218",
+   "CVE-2020-15250"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP NP",
+   "NP NP NP NP NP"
+  ],
+  "sims": [
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2018-11758",
+  "sentence": "If an attacker tricks a user of CayenneModeler into opening a malicious XML file, the attacker will be able to instruct the XML parser built into CayenneModeler to transfer files from a local machine to a remote machine controlled by the attacker.",
+  "pattern": "ATTACKER NP NP ATTACKER NP NP NP NP NP ATTACKER",
+  "demos": [
+   "CVE-2013-2067",
+   "CVE-2021-42392"
+  ],
+  "demo_patterns": [
+   "COMP NP VPV ADVP NP NP WHNP ATTACKER NP NP NP NP NP NP NP",
+   "ATTACKER NP NP NP NP NP"
+  ],
+  "sims": [
+   0.983,
+   0.985
+  ]
+ },
+ {
+  "cve": "CVE-2018-11758",
+  "sentence": "The cause of the issue is XML parser processing XML External Entity (XXE) declarations included in XML.",
+  "pattern": "NP NP VT NP",
+  "demos": [
+   "CVE-2018-8010",
+   "CVE-2015-5253"
+  ],
+  "demo_patterns": [
+   "NP VPV VT NP NP COMP NP NP",
+   "NP VPV NP VT NP NP NP"
+  ],
+  "sims": [
+   0.966,
+   0.973
+  ]
+ },
+ {
+  "cve": "CVE-2018-11758",
+  "sentence": "The vulnerability is addressed in Cayenne by disabling XXE processing in all operations that require XML parsing.",
+  "pattern": "NP NP VT NP WHNP NP VP",
+  "demos": [
+   "CVE-2020-26217",
+   "CVE-2020-1695"
+  ],
+  "demo_patterns": [
+   "NP WHNP NP VP",
+   "NP VT WHNP NP WHADVP NP VP"
+  ],
+  "sims": [
+   0.926,
+   0.928
+  ]
+ },
+ {
+  "cve": "CVE-2018-11771",
+  "sentence": "When reading a specially crafted ZIP archive, the read method of Apache Commons Compress 1.7 to 1.17's ZipArchiveInputStream can fail to return the correct EOF indication after the end of the stream has been reached.",
+  "pattern": "WHADVP ADJP NP VPV NP NP NP NP VP",
+  "demos": [
+   "CVE-2016-8738",
+   "CVE-2020-15250"
+  ],
+  "demo_patterns": [
+   "VPV NP NP NP ADJP VP NP NP WHNP NP WHADVP NP NP NP NP NP NP ATTACKER NP NP NP ADJP",
+   "NP ADVP VPV NP NP NP NP NP VP"
+  ],
+  "sims": [
+   0.957,
+   0.974
+  ]
+ },
+ {
+  "cve": "CVE-2018-11771",
+  "sentence": "When combined with a java.io.InputStreamReader this can lead to an infinite stream, which can be used to mount a denial of service attack against services that use Compress' zip package.",
+  "pattern": "WHADVP NP NP NP WHNP VT NP WHNP NP",
+  "demos": [
+   "CVE-2017-9804",
+   "CVE-2016-3094"
+  ],
+  "demo_patterns": [
+   "VPV NP NP NP ADJP VP NP NP WHNP NP WHADVP NP NP",
+   "COMP VPV WHADVP NP NP ATTACKER VT NP NP WHNP NP"
+  ],
+  "sims": [
+   0.942,
+   0.945
+  ]
+ },
+ {
+  "cve": "CVE-2018-12418",
+  "sentence": "Archive.java in Junrar before 1.0.1, as used in Apache Tika and other products, is affected by a denial of service vulnerability due to an infinite loop when handling corrupt RAR files.",
+  "pattern": "COMP VPV NP NP VT NP WHADVP NP",
+  "demos": [
+   "CVE-2021-31409",
+   "CVE-2015-5262"
+  ],
+  "demo_patterns": [
+   "NP COMP VPV NP NP ATTACKER VT NP",
+   "COMP VPV NP NP WHNP ATTACKER VT NP NP"
+  ],
+  "sims": [
+   0.94,
+   0.951
+  ]
+ },
+ {
+  "cve": "CVE-2018-1261",
+  "sentence": "Spring-integration-zip versions prior to 1.0.1 exposes an arbitrary file write vulnerability, which can be achieved using a specially crafted zip archive (affects other archives as well, bzip2, tar, xz, war, cpio, 7z) that holds path traversal filenames.",
+  "pattern": "VPV VT WHNP ADJP VP NP ADVP WHNP NP",
+  "demos": [
+   "CVE-2021-31684",
+   "CVE-2018-1000125"
+  ],
+  "demo_patterns": [
+   "NP COMP VPV WHNP VT NP",
+   "ADVP VPV PP NP VT NP WHNP NP WHNP VP ADVP ADVP NP NP"
+  ],
+  "sims": [
+   0.717,
+   0.755
+  ]
+ },
+ {
+  "cve": "CVE-2018-1261",
+  "sentence": "So when the filename gets concatenated to the target extraction directory, the final path ends up outside of the target folder.",
+  "pattern": "ADVP WHADVP NP NP NP PRT NP",
+  "demos": [
+   "CVE-2016-8738",
+   "CVE-2018-1000134"
+  ],
+  "demo_patterns": [
+   "VPV NP NP NP ADJP VP NP NP WHNP NP WHADVP NP NP NP NP NP NP ATTACKER NP NP NP ADJP",
+   "NP NP NP ADVP NP WHADVP NP VP VT NP NP NP WHADVP NP"
+  ],
+  "sims": [
+   0.939,
+   0.941
+  ]
+ },
+ {
+  "cve": "CVE-2018-1263",
+  "sentence": "Addresses partial fix in CVE-2018-1261.",
+  "pattern": "NP NP NP",
+  "demos": [
+   "CVE-2020-1926",
+   "CVE-2012-6092"
+  ],
+  "demo_patterns": [
+   "NP NP NP",
+   "NP NP NP"
+  ],
+  "sims": [
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2018-1263",
+  "sentence": "Pivotal spring-integration-zip, versions prior to 1.0.2, exposes an arbitrary file write vulnerability, that can be achieved using a specially crafted zip archive (affects other archives as well, bzip2, tar, xz, war, cpio, 7z), that holds path traversal filenames.",
+  "pattern": "VPV VP VT WHNP ADJP VP NP ADVP WHNP NP",
+  "demos": [
+   "CVE-2020-1695",
+   "CVE-2018-1000125"
+  ],
+  "demo_patterns": [
+   "NP VT WHNP NP WHADVP NP VP",
+   "ADVP VPV PP NP VT NP WHNP NP WHNP VP ADVP ADVP NP NP"
+  ],
+  "sims": [
+   0.704,
+   0.766
+  ]
+ },
+ {
+  "cve": "CVE-2018-1263",
+  "sentence": "So when the filename gets concatenated to the target extraction directory, the final path ends up outside of the target folder.",
+  "pattern": "ADVP WHADVP NP NP NP PRT NP",
+  "demos": [
+   "CVE-2016-8738",
+   "CVE-2018-1000134"
+  ],
+  "demo_patterns": [
+   "VPV NP NP NP ADJP VP NP NP WHNP NP WHADVP NP NP NP NP NP NP ATTACKER NP NP NP ADJP",
+   "NP NP NP ADVP NP WHADVP NP VP VT NP NP NP WHADVP NP"
+  ],
+  "sims": [
+   0.939,
+   0.941
+  ]
+ },
+ {
+  "cve": "CVE-2018-1273",
+  "sentence": "Spring Data Commons, versions prior to 1.13 to 1.13.10, 2.0 to 2.0.5, and older unsupported versions, contain a property binder vulnerability caused by improper neutralization of special elements.",
+  "pattern": "VPV NP NP NP NP",
+  "demos": [
+   "CVE-2020-15250",
+   "CVE-2021-23899"
+  ],
+  "demo_patterns": [
+   "VPV NP NP NP",
+   "VPV NP NP NP"
+  ],
+  "sims": [
+   0.995,
+   0.995
+  ]
+ },
+ {
+  "cve": "CVE-2018-1273",
+  "sentence": "An unauthenticated remote malicious user (or attacker) can supply specially crafted request parameters against Spring Data REST backed HTTP resources or using Spring Data's projection-based request payload binding hat can lead to a remote code execution attack.",
+  "pattern": "NP ATTACKER ADVP NP NP NP NP NP NP",
+  "demos": [
+   "CVE-2021-20218",
+   "CVE-2021-42392"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP NP NP NP NP",
+   "ATTACKER NP NP NP NP NP"
+  ],
+  "sims": [
+   0.991,
+   0.992
+  ]
+ },
+ {
+  "cve": "CVE-2018-12972",
+  "sentence": "An issue was discovered in OpenTSDB 2.3.0.",
+  "pattern": "NP VPV",
+  "demos": [
+   "CVE-2020-26217",
+   "CVE-2020-1926"
+  ],
+  "demo_patterns": [
+   "NP VPV",
+   "NP VPV"
+  ],
+  "sims": [
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2018-12972",
+  "sentence": "Many parameters to the /q URI can execute commands, including o, key, style, and yrange and y2range and their JSON input.",
+  "pattern": "NP NP NP PP NP NP NP",
+  "demos": [
+   "CVE-2018-11758",
+   "CVE-2020-15250"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP NP",
+   "NP NP NP NP NP"
+  ],
+  "sims": [
+   0.995,
+   0.995
+  ]
+ },
+ {
+  "cve": "CVE-2018-1304",
+  "sentence": "The URL pattern of \"\" (the empty string) which exactly maps to the context root was not correctly handled in Apache Tomcat 9.0.0.M1 to 9.0.4, 8.5.0 to 8.5.27, 8.0.0.RC1 to 8.0.49 and 7.0.0 to 7.0.84 when used as part of a security constraint definition.",
+  "pattern": "NP NP WHNP ADVP NP ADVP VPV WHADVP NP NP",
+  "demos": [
+   "CVE-2020-13925",
+   "CVE-2014-0034"
+  ],
+  "demo_patterns": [
+   "NP NP QP WHNP NP NP ADVP NP NP NP VT WHNP NP NP ADVP",
+   "NP NP VPV ADVP NP WHADVP NP VP WHNP ATTACKER NP NP"
+  ],
+  "sims": [
+   0.955,
+   0.96
+  ]
+ },
+ {
+  "cve": "CVE-2018-1304",
+  "sentence": "This caused the constraint to be ignored.",
+  "pattern": "NP NP VP",
+  "demos": [
+   "CVE-2020-26217",
+   "CVE-2020-26217"
+  ],
+  "demo_patterns": [
+   "NP NP NP WHNP VP",
+   "NP NP VP"
+  ],
+  "sims": [
+   0.933,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2018-1304",
+  "sentence": "It was, therefore, possible for unauthorised users to gain access to web application resources that should have been protected.",
+  "pattern": "NP ADVP NP NP NP WHNP VP",
+  "demos": [
+   "CVE-2020-13925",
+   "CVE-2018-8010"
+  ],
+  "demo_patterns": [
+   "NP NP QP WHNP NP NP ADVP NP NP NP VT WHNP NP NP ADVP",
+   "NP ADVP NP WHNP NP NP NP NP NP VP"
+  ],
+  "sims": [
+   0.97,
+   0.972
+  ]
+ },
+ {
+  "cve": "CVE-2018-1304",
+  "sentence": "Only security constraints with a URL pattern of the empty string were affected.",
+  "pattern": "NP NP NP VP",
+  "demos": [
+   "CVE-2020-26217",
+   "CVE-2020-26217"
+  ],
+  "demo_patterns": [
+   "NP NP NP WHNP VP",
+   "NP NP VP"
+  ],
+  "sims": [
+   0.97,
+   0.974
+  ]
+ },
+ {
+  "cve": "CVE-2018-18240",
+  "sentence": "Pippo through 1.11.0 allows remote code execution via a command to java.lang.ProcessBuilder because the XstreamEngine component does not use XStream's available protection mechanisms to restrict unmarshalling.",
+  "pattern": "VPV VT NP COMP NP NP NP",
+  "demos": [
+   "CVE-2018-8010",
+   "CVE-2018-20227"
+  ],
+  "demo_patterns": [
+   "NP VPV VT NP NP COMP NP NP",
+   "VPV VT NP NP"
+  ],
+  "sims": [
+   0.971,
+   0.975
+  ]
+ },
+ {
+  "cve": "CVE-2018-20227",
+  "sentence": "RDF4J 2.4.2 allows Directory Traversal via ../ in an entry in a ZIP archive.",
+  "pattern": "VPV VT NP NP",
+  "demos": [
+   "CVE-2018-1000632",
+   "CVE-2018-18240"
+  ],
+  "demo_patterns": [
+   "VPV NP VT NP NP",
+   "VPV VT NP COMP NP NP NP"
+  ],
+  "sims": [
+   0.972,
+   0.975
+  ]
+ },
+ {
+  "cve": "CVE-2018-8010",
+  "sentence": "This vulnerability in Apache Solr 6.0.0 to 6.6.3, 7.0.0 to 7.3.0 relates to an XML external entity expansion (XXE) in Solr config files (solrconfig.xml, schema.xml, managed-schema).",
+  "pattern": "NP VPV VT NP NP COMP NP NP",
+  "demos": [
+   "CVE-2015-5253",
+   "CVE-2018-18240"
+  ],
+  "demo_patterns": [
+   "NP VPV NP VT NP NP NP",
+   "VPV VT NP COMP NP NP NP"
+  ],
+  "sims": [
+   0.969,
+   0.971
+  ]
+ },
+ {
+  "cve": "CVE-2018-8010",
+  "sentence": "In addition, Xinclude functionality provided in these config files is also affected in a similar way.",
+  "pattern": "NP NP NP ADVP NP",
+  "demos": [
+   "CVE-2020-1953",
+   "CVE-2018-1000125"
+  ],
+  "demo_patterns": [
+   "ADVP NP NP NP ADVP NP NP NP",
+   "NP NP ADVP NP"
+  ],
+  "sims": [
+   0.968,
+   0.98
+  ]
+ },
+ {
+  "cve": "CVE-2018-8010",
+  "sentence": "The vulnerability can be used as XXE using file/ftp/http protocols in order to read arbitrary local files from the Solr server or the internal network.",
+  "pattern": "NP VT NP NP NP NP",
+  "demos": [
+   "CVE-2014-4172",
+   "CVE-2012-6092"
+  ],
+  "demo_patterns": [
+   "VT NP NP VPV NP NP NP NP WHNP ATTACKER NP NP COMP LST NP NP",
+   "VT NP VPV ATTACKER NP NP NP COMP NP NP NP VP NP NP LST NP NP"
+  ],
+  "sims": [
+   0.986,
+   0.986
+  ]
+ },
+ {
+  "cve": "CVE-2018-8010",
+  "sentence": "Users are advised to upgrade to either Solr 6.6.4 or Solr 7.3.1 releases both of which address the vulnerability.",
+  "pattern": "NP VPV NP NP WHNP NP",
+  "demos": [
+   "CVE-2022-42889",
+   "CVE-2020-1926"
+  ],
+  "demo_patterns": [
+   "NP VPV WHNP NP NP",
+   "NP NP WHNP NP"
+  ],
+  "sims": [
+   0.951,
+   0.951
+  ]
+ },
+ {
+  "cve": "CVE-2018-8010",
+  "sentence": "Once upgrade is complete, no other steps are required.",
+  "pattern": "NP ADJP NP VP",
+  "demos": [
+   "CVE-2020-26217",
+   "CVE-2020-1695"
+  ],
+  "demo_patterns": [
+   "NP NP VP",
+   "NP VT WHNP NP WHADVP NP VP"
+  ],
+  "sims": [
+   0.867,
+   0.875
+  ]
+ },
+ {
+  "cve": "CVE-2018-8010",
+  "sentence": "Those releases only allow external entities and Xincludes that refer to local files / zookeeper resources below the Solr instance directory (using Solr's ResourceLoader); usage of absolute URLs is denied.",
+  "pattern": "NP ADVP NP WHNP NP NP NP NP NP VP",
+  "demos": [
+   "CVE-2020-13925",
+   "CVE-2020-15250"
+  ],
+  "demo_patterns": [
+   "NP NP QP WHNP NP NP ADVP NP NP NP VT WHNP NP NP ADVP",
+   "NP ADVP VPV NP NP NP NP NP VP"
+  ],
+  "sims": [
+   0.979,
+   0.988
+  ]
+ },
+ {
+  "cve": "CVE-2018-8010",
+  "sentence": "Keep in mind, that external entities and XInclude are explicitly supported to better structure config files in large installations.",
+  "pattern": "NP NP NP ADVP NP NP",
+  "demos": [
+   "CVE-2018-1263",
+   "CVE-2020-1953"
+  ],
+  "demo_patterns": [
+   "NP NP NP",
+   "ADVP NP NP NP ADVP NP NP NP"
+  ],
+  "sims": [
+   0.973,
+   0.981
+  ]
+ },
+ {
+  "cve": "CVE-2018-8010",
+  "sentence": "Before Solr 6 this was no problem, as config files were not accessible through the APIs.",
+  "pattern": "NP NP NP NP NP",
+  "demos": [
+   "CVE-2018-11758",
+   "CVE-2021-20218"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP NP",
+   "NP NP NP NP NP"
+  ],
+  "sims": [
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2019-0222",
+  "sentence": "In Apache ActiveMQ 5.0.0 - 5.15.8, unmarshalling corrupt MQTT frame can lead to broker Out of Memory exception making it unresponsive.",
+  "pattern": "VPV NP NP NP NP ADJP",
+  "demos": [
+   "CVE-2020-15250",
+   "CVE-2018-1273"
+  ],
+  "demo_patterns": [
+   "VPV NP NP NP",
+   "VPV NP NP NP NP"
+  ],
+  "sims": [
+   0.98,
+   0.985
+  ]
+ },
+ {
+  "cve": "CVE-2019-10094",
+  "sentence": "A carefully crafted package/compressed file that, when unzipped/uncompressed yields the same file (a quine), causes a StackOverflowError in Apache Tika's RecursiveParserWrapper in versions 1.7-1.21.",
+  "pattern": "ADJP ADJP WHNP WHADVP ADJP NP NP NP COMP VPV",
+  "demos": [
+   "CVE-2016-5394",
+   "CVE-2019-12415"
+  ],
+  "demo_patterns": [
+   "VT VPV NP NP NP ADJP NP NP NP ADJP NP",
+   "VPV WHADVP NP ADJP ADJP ATTACKER NP NP NP VT"
+  ],
+  "sims": [
+   0.894,
+   0.896
+  ]
+ },
+ {
+  "cve": "CVE-2019-10094",
+  "sentence": "Apache Tika users should upgrade to 1.22 or later.",
+  "pattern": "NP VPV ADVP",
+  "demos": [
+   "CVE-2020-1926",
+   "CVE-2020-26217"
+  ],
+  "demo_patterns": [
+   "NP VPV",
+   "NP VPV"
+  ],
+  "sims": [
+   0.942,
+   0.942
+  ]
+ },
+ {
+  "cve": "CVE-2019-10219",
+  "sentence": "A vulnerability was found in Hibernate-Validator.",
+  "pattern": "NP NP",
+  "demos": [
+   "CVE-2018-1263",
+   "CVE-2018-1000134"
+  ],
+  "demo_patterns": [
+   "NP NP NP",
+   "NP NP"
+  ],
+  "sims": [
+   0.982,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2019-10219",
+  "sentence": "The SafeHtml validator annotation fails to properly sanitize payloads consisting of potentially malicious code in HTML comments and instructions.",
+  "pattern": "NP ADVP NP ADJP NP",
+  "demos": [
+   "CVE-2018-1000125",
+   "CVE-2020-15250"
+  ],
+  "demo_patterns": [
+   "NP NP ADVP NP",
+   "NP ADVP NP"
+  ],
+  "sims": [
+   0.915,
+   0.952
+  ]
+ },
+ {
+  "cve": "CVE-2019-10219",
+  "sentence": "This vulnerability can result in an XSS attack.",
+  "pattern": "NP NP",
+  "demos": [
+   "CVE-2020-1926",
+   "CVE-2018-1000134"
+  ],
+  "demo_patterns": [
+   "NP NP NP",
+   "NP NP"
+  ],
+  "sims": [
+   0.982,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2019-12402",
+  "sentence": "The file name encoding algorithm used internally in Apache Commons Compress 1.15 to 1.18 can get into an infinite loop when faced with specially crafted inputs.",
+  "pattern": "NP NP ADVP VPV NP WHADVP ADJP",
+  "demos": [
+   "CVE-2018-1000125",
+   "CVE-2018-1000632"
+  ],
+  "demo_patterns": [
+   "NP NP ADVP NP",
+   "NP NP ADVP"
+  ],
+  "sims": [
+   0.921,
+   0.935
+  ]
+ },
+ {
+  "cve": "CVE-2019-12402",
+  "sentence": "This can lead to a denial of service attack if an attacker can choose the file names inside of an archive created by Compress.",
+  "pattern": "NP VT ATTACKER NP NP NP",
+  "demos": [
+   "CVE-2015-1831",
+   "CVE-2018-8010"
+  ],
+  "demo_patterns": [
+   "NP NP NP VPV ATTACKER NP NP NP",
+   "NP VT NP NP NP NP"
+  ],
+  "sims": [
+   0.98,
+   0.98
+  ]
+ },
+ {
+  "cve": "CVE-2019-12415",
+  "sentence": "In Apache POI up to 4.1.0, when using the tool XSSFExportToXml to convert user-provided Microsoft Excel documents, a specially crafted document can allow an attacker to read files from the local filesystem or from internal network resources via XML External Entity (XXE) Processing.",
+  "pattern": "VPV WHADVP NP ADJP ADJP ATTACKER NP NP NP VT",
+  "demos": [
+   "CVE-2016-5394",
+   "CVE-2020-1957"
+  ],
+  "demo_patterns": [
+   "VT VPV NP NP NP ADJP NP NP NP ADJP NP",
+   "VPV WHADVP NP NP ADJP NP"
+  ],
+  "sims": [
+   0.946,
+   0.968
+  ]
+ },
+ {
+  "cve": "CVE-2020-13925",
+  "sentence": "Similar to CVE-2020-1956, Kylin has one more restful API which concatenates the API inputs into OS commands and then executes them on the server; while the reported API misses necessary input validation, which causes the hackers to have the possibility to execute OS command remotely.",
+  "pattern": "NP NP QP WHNP NP NP ADVP NP NP NP VT WHNP NP NP ADVP",
+  "demos": [
+   "CVE-2018-1000134",
+   "CVE-2018-8010"
+  ],
+  "demo_patterns": [
+   "NP NP NP ADVP NP WHADVP NP VP VT NP NP NP WHADVP NP",
+   "NP ADVP NP WHNP NP NP NP NP NP VP"
+  ],
+  "sims": [
+   0.974,
+   0.979
+  ]
+ },
+ {
+  "cve": "CVE-2020-13925",
+  "sentence": "Users of all previous versions after 2.3 should upgrade to 3.1.0.",
+  "pattern": "NP NP NP NP",
+  "demos": [
+   "CVE-2021-20218",
+   "CVE-2021-28164"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP",
+   "NP NP NP NP"
+  ],
+  "sims": [
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2020-15250",
+  "sentence": "In JUnit4 from version 4.7 and before 4.13.1, the test rule TemporaryFolder contains a local information disclosure vulnerability.",
+  "pattern": "VPV NP NP",
+  "demos": [
+   "CVE-2021-23899",
+   "CVE-2020-1953"
+  ],
+  "demo_patterns": [
+   "VPV NP NP NP",
+   "VPV NP NP"
+  ],
+  "sims": [
+   0.982,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2020-15250",
+  "sentence": "On Unix like systems, the system's temporary directory is shared between all users on that system.",
+  "pattern": "NP NP NP NP NP",
+  "demos": [
+   "CVE-2018-8010",
+   "CVE-2018-11758"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP NP",
+   "NP NP NP NP NP"
+  ],
+  "sims": [
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2020-15250",
+  "sentence": "Because of this, when files and directories are written into this directory they are, by default, readable by other users on that same system.",
+  "pattern": "NP WHADVP NP NP NP NP NP NP",
+  "demos": [
+   "CVE-2021-28164",
+   "CVE-2021-20218"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP NP NP",
+   "NP NP NP NP NP NP NP NP"
+  ],
+  "sims": [
+   0.994,
+   0.994
+  ]
+ },
+ {
+  "cve": "CVE-2020-15250",
+  "sentence": "This vulnerability does not allow other users to overwrite the contents of these directories or files.",
+  "pattern": "NP NP NP NP",
+  "demos": [
+   "CVE-2017-9804",
+   "CVE-2021-28164"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP",
+   "NP NP NP NP"
+  ],
+  "sims": [
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2020-15250",
+  "sentence": "This is purely an information disclosure vulnerability.",
+  "pattern": "NP ADVP NP",
+  "demos": [
+   "CVE-2019-10219",
+   "CVE-2018-1000125"
+  ],
+  "demo_patterns": [
+   "NP ADVP NP ADJP NP",
+   "NP NP ADVP NP"
+  ],
+  "sims": [
+   0.952,
+   0.954
+  ]
+ },
+ {
+  "cve": "CVE-2020-15250",
+  "sentence": "This vulnerability impacts you if the JUnit tests write sensitive information, like API keys or passwords, into the temporary folder, and the JUnit tests execute in an environment where the OS has other untrusted users.",
+  "pattern": "NP NP NP NP NP NP NP NP WHADVP NP NP",
+  "demos": [
+   "CVE-2021-42392",
+   "CVE-2021-20218"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP NP NP",
+   "NP NP NP NP NP NP NP NP"
+  ],
+  "sims": [
+   0.995,
+   0.996
+  ]
+ },
+ {
+  "cve": "CVE-2020-15250",
+  "sentence": "Because certain JDK file system APIs were only added in JDK 1.7, this this fix is dependent upon the version of the JDK you are using.",
+  "pattern": "NP ADVP VPV NP NP NP NP NP VP",
+  "demos": [
+   "CVE-2018-11771",
+   "CVE-2018-8010"
+  ],
+  "demo_patterns": [
+   "WHADVP ADJP NP VPV NP NP NP NP VP",
+   "NP ADVP NP WHNP NP NP NP NP NP VP"
+  ],
+  "sims": [
+   0.974,
+   0.988
+  ]
+ },
+ {
+  "cve": "CVE-2020-15250",
+  "sentence": "For Java 1.7 and higher users: this vulnerability is fixed in 4.13.1.",
+  "pattern": "VPV NP NP NP",
+  "demos": [
+   "CVE-2018-1273",
+   "CVE-2021-23899"
+  ],
+  "demo_patterns": [
+   "VPV NP NP NP NP",
+   "VPV NP NP NP"
+  ],
+  "sims": [
+   0.995,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2020-15250",
+  "sentence": "For Java 1.6 and lower users: no patch is available, you must use the workaround below.",
+  "pattern": "VPV NP NP ADJP NP NP ADVP",
+  "demos": [
+   "CVE-2019-0222",
+   "CVE-2016-5394"
+  ],
+  "demo_patterns": [
+   "VPV NP NP NP NP ADJP",
+   "VT VPV NP NP NP ADJP NP NP NP ADJP NP"
+  ],
+  "sims": [
+   0.94,
+   0.947
+  ]
+ },
+ {
+  "cve": "CVE-2020-15250",
+  "sentence": "If you are unable to patch, or are stuck running on Java 1.6, specifying the `java.io.tmpdir` system environment variable to a directory that is exclusively owned by the executing user will fix this vulnerability.",
+  "pattern": "NP NP VPV NP NP WHNP ADVP NP NP",
+  "demos": [
+   "CVE-2018-1000632",
+   "CVE-2015-1831"
+  ],
+  "demo_patterns": [
+   "NP NP NP WHNP ATTACKER NP NP",
+   "NP NP NP VPV ATTACKER NP NP NP"
+  ],
+  "sims": [
+   0.974,
+   0.975
+  ]
+ },
+ {
+  "cve": "CVE-2020-15250",
+  "sentence": "For more information, including an example of vulnerable code, see the referenced GitHub Security Advisory.",
+  "pattern": "NP NP NP NP",
+  "demos": [
+   "CVE-2021-20218",
+   "CVE-2020-13925"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP",
+   "NP NP NP NP"
+  ],
+  "sims": [
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2020-1695",
+  "sentence": "A flaw was found in all resteasy 3.x.x versions prior to 3.12.0.Final and all resteasy 4.x.x versions prior to 4.6.0.Final, where an improper input validation results in returning an illegal header that integrates into the server's response.",
+  "pattern": "NP NP NP NP NP NP NP WHADVP VT NP WHNP NP",
+  "demos": [
+   "CVE-2020-1953",
+   "CVE-2022-42889"
+  ],
+  "demo_patterns": [
+   "NP NP NP WHNP NP NP NP NP NP",
+   "NP NP NP NP WHADVP NP NP NP WHNP NP"
+  ],
+  "sims": [
+   0.992,
+   0.995
+  ]
+ },
+ {
+  "cve": "CVE-2020-1695",
+  "sentence": "This flaw may result in an injection, which leads to unexpected behavior when the HTTP response is constructed.",
+  "pattern": "NP VT WHNP NP WHADVP NP VP",
+  "demos": [
+   "CVE-2020-26217",
+   "CVE-2018-11758"
+  ],
+  "demo_patterns": [
+   "NP WHNP NP VP",
+   "NP NP VT NP WHNP NP VP"
+  ],
+  "sims": [
+   0.918,
+   0.928
+  ]
+ },
+ {
+  "cve": "CVE-2020-1926",
+  "sentence": "Apache Hive cookie signature verification used a non constant time comparison which is known to be vulnerable to timing attacks.",
+  "pattern": "NP NP WHNP NP",
+  "demos": [
+   "CVE-2018-1000134",
+   "CVE-2021-42392"
+  ],
+  "demo_patterns": [
+   "NP WHNP NP NP",
+   "NP NP NP WHNP NP"
+  ],
+  "sims": [
+   0.973,
+   0.985
+  ]
+ },
+ {
+  "cve": "CVE-2020-1926",
+  "sentence": "This could allow recovery of another users cookie signature.",
+  "pattern": "NP NP NP",
+  "demos": [
+   "CVE-2012-6092",
+   "CVE-2018-1263"
+  ],
+  "demo_patterns": [
+   "NP NP NP",
+   "NP NP NP"
+  ],
+  "sims": [
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2020-1926",
+  "sentence": "The issue was addressed in Apache Hive 2.3.8",
+  "pattern": "NP VPV",
+  "demos": [
+   "CVE-2018-12972",
+   "CVE-2018-11758"
+  ],
+  "demo_patterns": [
+   "NP VPV",
+   "NP VPV"
+  ],
+  "sims": [
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2020-1953",
+  "sentence": "Apache Commons Configuration uses a third-party library to parse YAML files which by default allows the instantiation of classes if the YAML includes special statements.",
+  "pattern": "NP NP NP WHNP NP NP NP NP NP",
+  "demos": [
+   "CVE-2018-1000134",
+   "CVE-2021-27582"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP WHNP NP NP",
+   "NP NP NP NP WHNP NP NP"
+  ],
+  "sims": [
+   0.997,
+   0.997
+  ]
+ },
+ {
+  "cve": "CVE-2020-1953",
+  "sentence": "Apache Commons Configuration versions 2.2, 2.3, 2.4, 2.5, 2.6 did not change the default settings of this library.",
+  "pattern": "VPV NP NP",
+  "demos": [
+   "CVE-2021-23899",
+   "CVE-2020-15250"
+  ],
+  "demo_patterns": [
+   "VPV NP NP NP",
+   "VPV NP NP"
+  ],
+  "sims": [
+   0.982,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2020-1953",
+  "sentence": "So if a YAML file was loaded from an untrusted source, it could therefore load and execute code out of the control of the host application.",
+  "pattern": "ADVP NP NP NP ADVP NP NP NP",
+  "demos": [
+   "CVE-2018-1273",
+   "CVE-2018-8010"
+  ],
+  "demo_patterns": [
+   "NP ATTACKER ADVP NP NP NP NP NP NP",
+   "NP NP NP ADVP NP NP"
+  ],
+  "sims": [
+   0.976,
+   0.981
+  ]
+ },
+ {
+  "cve": "CVE-2020-1957",
+  "sentence": "Apache Shiro before 1.5.2, when using Apache Shiro with Spring dynamic controllers, a specially crafted request may cause an authentication bypass.",
+  "pattern": "VPV WHADVP NP NP ADJP NP",
+  "demos": [
+   "CVE-2016-5394",
+   "CVE-2019-12415"
+  ],
+  "demo_patterns": [
+   "VT VPV NP NP NP ADJP NP NP NP ADJP NP",
+   "VPV WHADVP NP ADJP ADJP ATTACKER NP NP NP VT"
+  ],
+  "sims": [
+   0.937,
+   0.968
+  ]
+ },
+ {
+  "cve": "CVE-2020-26217",
+  "sentence": "XStream before version 1.4.14 is vulnerable to Remote Code Execution.The vulnerability may allow a remote attacker to run arbitrary shell commands only by manipulating the processed input stream.",
+  "pattern": "VPV NP ATTACKER NP ADVP NP",
+  "demos": [
+   "CVE-2020-15250",
+   "CVE-2017-1000487"
+  ],
+  "demo_patterns": [
+   "NP ADVP NP",
+   "VPV VT NP ADVP NP NP"
+  ],
+  "sims": [
+   0.922,
+   0.933
+  ]
+ },
+ {
+  "cve": "CVE-2020-26217",
+  "sentence": "Only users who rely on blocklists are affected.",
+  "pattern": "NP WHNP NP VP",
+  "demos": [
+   "CVE-2020-1695",
+   "CVE-2018-11758"
+  ],
+  "demo_patterns": [
+   "NP VT WHNP NP WHADVP NP VP",
+   "NP NP VT NP WHNP NP VP"
+  ],
+  "sims": [
+   0.918,
+   0.926
+  ]
+ },
+ {
+  "cve": "CVE-2020-26217",
+  "sentence": "Anyone using XStream's Security Framework allowlist is not affected.",
+  "pattern": "NP NP VP",
+  "demos": [
+   "CVE-2018-1304",
+   "CVE-2018-1304"
+  ],
+  "demo_patterns": [
+   "NP NP NP VP",
+   "NP NP VP"
+  ],
+  "sims": [
+   0.974,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2020-26217",
+  "sentence": "The linked advisory provides code workarounds for users who cannot upgrade.",
+  "pattern": "NP NP NP WHNP VP",
+  "demos": [
+   "CVE-2018-8010",
+   "CVE-2021-42392"
+  ],
+  "demo_patterns": [
+   "NP ADVP NP WHNP NP NP NP NP NP VP",
+   "NP NP NP WHNP NP"
+  ],
+  "sims": [
+   0.971,
+   0.973
+  ]
+ },
+ {
+  "cve": "CVE-2020-26217",
+  "sentence": "The issue is fixed in version 1.4.14.",
+  "pattern": "NP VPV",
+  "demos": [
+   "CVE-2018-11758",
+   "CVE-2020-1926"
+  ],
+  "demo_patterns": [
+   "NP VPV",
+   "NP VPV"
+  ],
+  "sims": [
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2021-20218",
+  "sentence": "A flaw was found in the fabric8 kubernetes-client in version 4.2.0 and after.",
+  "pattern": "NP COMP VPV PP",
+  "demos": [
+   "CVE-2019-10094",
+   "CVE-2021-31684"
+  ],
+  "demo_patterns": [
+   "NP VPV ADVP",
+   "NP COMP VPV WHNP VT NP"
+  ],
+  "sims": [
+   0.869,
+   0.876
+  ]
+ },
+ {
+  "cve": "CVE-2021-20218",
+  "sentence": "This flaw allows a malicious pod/container to cause applications using the fabric8 kubernetes-client `copy` command to extract files outside the working path.",
+  "pattern": "NP NP NP NP NP NP NP NP",
+  "demos": [
+   "CVE-2021-42392",
+   "CVE-2021-28164"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP NP NP",
+   "NP NP NP NP NP NP"
+  ],
+  "sims": [
+   0.999,
+   0.999
+  ]
+ },
+ {
+  "cve": "CVE-2021-20218",
+  "sentence": "The highest threat from this vulnerability is to integrity and system availability.",
+  "pattern": "NP NP NP NP",
+  "demos": [
+   "CVE-2020-15250",
+   "CVE-2020-15250"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP",
+   "NP NP NP NP"
+  ],
+  "sims": [
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2021-20218",
+  "sentence": "This has been fixed in kubernetes-client-4.13.2 kubernetes-client-5.0.2 kubernetes-client-4.11.2 kubernetes-client-4.7.2",
+  "pattern": "NP NP NP NP NP",
+  "demos": [
+   "CVE-2018-8010",
+   "CVE-2020-15250"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP NP",
+   "NP NP NP NP NP"
+  ],
+  "sims": [
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2021-23899",
+  "sentence": "OWASP json-sanitizer before 1.2.2 may emit closing SCRIPT tags and CDATA section delimiters for crafted input.",
+  "pattern": "VPV NP NP NP",
+  "demos": [
+   "CVE-2018-1273",
+   "CVE-2020-15250"
+  ],
+  "demo_patterns": [
+   "VPV NP NP NP NP",
+   "VPV NP NP NP"
+  ],
+  "sims": [
+   0.995,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2021-23899",
+  "sentence": "This allows an attacker to inject arbitrary HTML or XML into embedding documents.",
+  "pattern": "NP ATTACKER NP NP",
+  "demos": [
+   "CVE-2019-12402",
+   "CVE-2018-1000632"
+  ],
+  "demo_patterns": [
+   "NP VT ATTACKER NP NP NP",
+   "NP ATTACKER NP NP"
+  ],
+  "sims": [
+   0.962,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2021-27582",
+  "sentence": "org/mitre/oauth2/web/OAuthConfirmationController.java in the OpenID Connect server implementation for MITREid Connect through 1.3.3 contains a Mass Assignment (aka Autobinding) vulnerability.",
+  "pattern": "COMP NP NP VPV NP",
+  "demos": [
+   "CVE-2017-15717",
+   "CVE-2015-5253"
+  ],
+  "demo_patterns": [
+   "NP VPV NP NP",
+   "NP VPV NP VT NP NP NP"
+  ],
+  "sims": [
+   0.945,
+   0.95
+  ]
+ },
+ {
+  "cve": "CVE-2021-27582",
+  "sentence": "This arises due to unsafe usage of the @ModelAttribute annotation during the OAuth authorization flow, in which HTTP request parameters affect an authorizationRequest.",
+  "pattern": "NP NP NP NP WHNP NP NP",
+  "demos": [
+   "CVE-2020-1953",
+   "CVE-2018-1000134"
+  ],
+  "demo_patterns": [
+   "NP NP NP WHNP NP NP NP NP NP",
+   "NP NP NP NP WHNP NP NP"
+  ],
+  "sims": [
+   0.997,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2021-28164",
+  "sentence": "In Eclipse Jetty 9.4.37.v20210219 to 9.4.38.v20210224, the default compliance mode allows requests with URIs that contain %2e or %2e%2e segments to access protected resources within the WEB-INF directory.",
+  "pattern": "VPV NP NP NP WHNP VP NP NP NP",
+  "demos": [
+   "CVE-2017-18349",
+   "CVE-2016-8738"
+  ],
+  "demo_patterns": [
+   "NP VPV NP NP NP ATTACKER NP NP NP NP NP NP NP WHNP COMP",
+   "VPV NP NP NP ADJP VP NP NP WHNP NP WHADVP NP NP NP NP NP NP ATTACKER NP NP NP ADJP"
+  ],
+  "sims": [
+   0.987,
+   0.988
+  ]
+ },
+ {
+  "cve": "CVE-2021-28164",
+  "sentence": "For example a request to /context/%2e/WEB-INF/web.xml can retrieve the web.xml file.",
+  "pattern": "NP NP NP NP NP NP",
+  "demos": [
+   "CVE-2021-20218",
+   "CVE-2021-42392"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP NP",
+   "NP NP NP NP NP NP"
+  ],
+  "sims": [
+   0.999,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2021-28164",
+  "sentence": "This can reveal sensitive information regarding the implementation of a web application.",
+  "pattern": "NP NP NP NP",
+  "demos": [
+   "CVE-2020-15250",
+   "CVE-2021-20218"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP",
+   "NP NP NP NP"
+  ],
+  "sims": [
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2021-31404",
+  "sentence": "Non-constant-time comparison of CSRF tokens in UIDL request handler in com.vaadin:flow-server versions 1.0.0 through 1.0.13 (Vaadin 10.0.0 through 10.0.16), 1.1.0 prior to 2.0.0 (Vaadin 11 prior to 14), 2.0.0 through 2.4.6 (Vaadin 14.0.0 through 14.4.6), 3.0.0 prior to 5.0.0 (Vaadin 15 prior to 18), and 5.0.0 through 5.0.2 (Vaadin 18.0.0 through 18.0.5) allows attacker to guess a security token via timing attack.",
+  "pattern": "NP VT NP VPV NP NP NP NP NP NP QP NP NP NP NP NP NP QP NP NP ATTACKER NP NP",
+  "demos": [
+   "CVE-2020-15250",
+   "CVE-2017-18349"
+  ],
+  "demo_patterns": [
+   "NP WHADVP NP NP NP NP NP NP",
+   "NP VPV NP NP NP ATTACKER NP NP NP NP NP NP NP WHNP COMP"
+  ],
+  "sims": [
+   0.992,
+   0.996
+  ]
+ },
+ {
+  "cve": "CVE-2021-31409",
+  "sentence": "Unsafe validation RegEx in EmailValidator component in com.vaadin:vaadin-compatibility-server versions 8.0.0 through 8.12.4 (Vaadin versions 8.0.0 through 8.12.4) allows attackers to cause uncontrolled resource consumption by submitting malicious email addresses.",
+  "pattern": "NP COMP VPV NP NP ATTACKER VT NP",
+  "demos": [
+   "CVE-2015-5262",
+   "CVE-2022-45688"
+  ],
+  "demo_patterns": [
+   "COMP VPV NP NP WHNP ATTACKER VT NP NP",
+   "NP COMP VPV ATTACKER VT NP NP"
+  ],
+  "sims": [
+   0.956,
+   0.971
+  ]
+ },
+ {
+  "cve": "CVE-2021-31684",
+  "sentence": "A vulnerability was discovered in the indexOf function of JSONParserByteArray in JSON Smart versions 1.3 and 2.4 which causes a denial of service (DOS) via a crafted web request.",
+  "pattern": "NP COMP VPV WHNP VT NP",
+  "demos": [
+   "CVE-2022-45688",
+   "CVE-2021-31409"
+  ],
+  "demo_patterns": [
+   "NP COMP VPV ATTACKER VT NP NP",
+   "NP COMP VPV NP NP ATTACKER VT NP"
+  ],
+  "sims": [
+   0.901,
+   0.917
+  ]
+ },
+ {
+  "cve": "CVE-2021-42392",
+  "sentence": "The org.h2.util.JdbcUtils.getConnection method of the H2 database takes as parameters the class name of the driver and URL of the database.",
+  "pattern": "NP NP NP NP NP NP",
+  "demos": [
+   "CVE-2018-8010",
+   "CVE-2021-28164"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP NP",
+   "NP NP NP NP NP NP"
+  ],
+  "sims": [
+   0.999,
+   1.0
+  ]
+ },
+ {
+  "cve": "CVE-2021-42392",
+  "sentence": "An attacker may pass a JNDI driver name and a URL leading to a LDAP or RMI servers, causing remote code execution.",
+  "pattern": "ATTACKER NP NP NP NP NP",
+  "demos": [
+   "CVE-2021-28164",
+   "CVE-2018-1273"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP NP NP",
+   "NP ATTACKER ADVP NP NP NP NP NP NP"
+  ],
+  "sims": [
+   0.992,
+   0.992
+  ]
+ },
+ {
+  "cve": "CVE-2021-42392",
+  "sentence": "This can be exploited through various attack vectors, most notably through the H2 Console which leads to unauthenticated remote code execution.",
+  "pattern": "NP NP NP WHNP NP",
+  "demos": [
+   "CVE-2021-27582",
+   "CVE-2020-1926"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP WHNP NP NP",
+   "NP NP WHNP NP"
+  ],
+  "sims": [
+   0.979,
+   0.985
+  ]
+ },
+ {
+  "cve": "CVE-2022-42889",
+  "sentence": "Apache Commons Text performs variable interpolation, allowing properties to be dynamically evaluated and expanded.",
+  "pattern": "NP NP NP ADVP VP",
+  "demos": [
+   "CVE-2018-1304",
+   "CVE-2018-8010"
+  ],
+  "demo_patterns": [
+   "NP NP NP VP",
+   "NP NP NP ADVP NP"
+  ],
+  "sims": [
+   0.962,
+   0.967
+  ]
+ },
+ {
+  "cve": "CVE-2022-42889",
+  "sentence": "The standard format for interpolation is \"${prefix:name}\", where \"prefix\" is used to locate an instance of org.apache.commons.text.lookup.StringLookup that performs the interpolation.",
+  "pattern": "NP NP NP NP WHADVP NP NP NP WHNP NP",
+  "demos": [
+   "CVE-2020-1953",
+   "CVE-2020-1695"
+  ],
+  "demo_patterns": [
+   "NP NP NP WHNP NP NP NP NP NP",
+   "NP NP NP NP NP NP NP WHADVP VT NP WHNP NP"
+  ],
+  "sims": [
+   0.988,
+   0.995
+  ]
+ },
+ {
+  "cve": "CVE-2022-42889",
+  "sentence": "Starting with version 1.5 and continuing through 1.9, the set of default Lookup instances included interpolators that could result in arbitrary code execution or contact with remote servers.",
+  "pattern": "VPV NP NP NP NP WHNP VT NP",
+  "demos": [
+   "CVE-2014-4172",
+   "CVE-2017-9804"
+  ],
+  "demo_patterns": [
+   "VT NP NP VPV NP NP NP NP WHNP ATTACKER NP NP COMP LST NP NP",
+   "VPV NP NP NP ADJP VP NP NP WHNP NP WHADVP NP NP"
+  ],
+  "sims": [
+   0.974,
+   0.976
+  ]
+ },
+ {
+  "cve": "CVE-2022-42889",
+  "sentence": "These lookups are: - \"script\" - execute expressions using the JVM script execution engine (javax.script) - \"dns\" - resolve dns records - \"url\" - load values from urls, including from remote servers Applications using the interpolation defaults in the affected versions may be vulnerable to remote code execution or unintentional contact with remote servers if untrusted configuration values are used.",
+  "pattern": "NP NP NP NP NP NP NP NP NP NP NP NP NP VT NP NP NP VP",
+  "demos": [
+   "CVE-2020-15250",
+   "CVE-2021-20218"
+  ],
+  "demo_patterns": [
+   "NP NP NP NP NP NP NP NP WHADVP NP NP",
+   "NP NP NP NP NP NP NP NP"
+  ],
+  "sims": [
+   0.994,
+   0.994
+  ]
+ },
+ {
+  "cve": "CVE-2022-42889",
+  "sentence": "Users are recommended to upgrade to Apache Commons Text 1.10.0, which disables the problematic interpolators by default.",
+  "pattern": "NP VPV WHNP NP NP",
+  "demos": [
+   "CVE-2017-15717",
+   "CVE-2018-8010"
+  ],
+  "demo_patterns": [
+   "NP VPV NP NP",
+   "NP VPV NP NP WHNP NP"
+  ],
+  "sims": [
+   0.936,
+   0.951
+  ]
+ },
+ {
+  "cve": "CVE-2022-45688",
+  "sentence": "A stack overflow in the XML.toJSONObject component of hutool-json v5.8.10 allows attackers to cause a Denial of Service (DoS) via crafted JSON or XML data.",
+  "pattern": "NP COMP VPV ATTACKER VT NP NP",
+  "demos": [
+   "CVE-2018-8010",
+   "CVE-2021-31409"
+  ],
+  "demo_patterns": [
+   "NP VPV VT NP NP COMP NP NP",
+   "NP COMP VPV NP NP ATTACKER VT NP"
+  ],
+  "sims": [
+   0.952,
+   0.971
+  ]
+ }
+]

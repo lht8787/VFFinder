@@ -1,0 +1,41 @@
+cve,av_draft,rc_draft,draft_note
+CVE-2009-1523,directory traversal sequences in the URI,None,
+CVE-2012-6092,the refresh parameter to PortfolioPublishServlet.java || debug logs || subscribe messages in webapp/websocket/chat.js,None,
+CVE-2014-3651,a large value in the size parameter to auth/qrcode,None,
+CVE-2015-1831,None,None,'via unspecified vectors' khong mang thong tin -> AV=None
+CVE-2015-5174,"a /.. (slash dot dot) in a pathname used by a web application in a getResource, getResourceAsStream, or getResourcePaths call",None,
+CVE-2015-5253,a crafted SAML response with a valid signed assertion,None,"'wrapping attack' la loai tan cong, khong tinh RC"
+CVE-2015-5262,None,ignores the http.socket.timeout configuration setting during an SSL handshake,'unspecified vectors' -> AV=None
+CVE-2016-3081,method: prefix,chained expressions,RC mo ho: 'related to chained expressions'
+CVE-2016-6798,None,uses an insecure SAX parser to validate the input string,'XXE attacks' la loai tan cong
+CVE-2016-6802,use of a non-root servlet context path,None,sau 'by leveraging'
+CVE-2016-8738,special URL || vectors related to improper action name clean up,improper action name clean up,mo ta GOP 2 CVE (8738 va 4436)
+CVE-2017-1000487,None,does not correctly process the contents of double quoted strings,
+CVE-2017-15700,the Sling login form,flaw in the org.apache.sling.auth.core.AuthUtil#isRedirectValid method,RC dang 'A flaw in ...': mo ho
+CVE-2017-15717,special crafted URLs,the way URLs are escaped and encoded in the org.apache.sling.xss.impl.XSSAPIImpl#getValidHref and org.apache.sling.xss.impl.XSSFilterImpl#isValidHref,
+CVE-2017-18349,a crafted JSON request || a crafted rmi:// URI in the dataSourceName field of HTTP POST data,None,'mishandled in AjaxApplication.java' khong tinh RC (mo ho)
+CVE-2017-7957,"an xstream.fromXML(""<void/>"") call",mishandles attempts to create an instance of the primitive type 'void' during unmarshalling,AV theo 'as demonstrated by': mo ho
+CVE-2018-1000125,an attacker crafting a token with a valid header and body and then requests it to be validated,decoded and thus implicitly validated even if it lacks a valid signature,
+CVE-2018-1000632,an attacker specifying attributes or elements in the XML document,None,'XML Injection' la loai
+CVE-2018-11758,opening a malicious XML file,XML parser processing XML External Entity (XXE) declarations included in XML,'The cause of the issue is ...'
+CVE-2018-11771,a specially crafted ZIP archive,can fail to return the correct EOF indication after the end of the stream has been reached,
+CVE-2018-12418,None,an infinite loop when handling corrupt RAR files,'due to'; 'corrupt RAR files' co the la AV (mo ho)
+CVE-2018-1261,a specially crafted zip archive,the filename gets concatenated to the target extraction directory,
+CVE-2018-1263,a specially crafted zip archive,the filename gets concatenated to the target extraction directory,
+CVE-2018-12972,Many parameters to the /q URI,None,
+CVE-2018-18240,a command to java.lang.ProcessBuilder,does not use XStream's available protection mechanisms to restrict unmarshalling,
+CVE-2018-8010,file/ftp/http protocols,None,'XXE' la loai
+CVE-2019-0222,unmarshalling corrupt MQTT frame,None,
+CVE-2019-12402,specially crafted inputs,can get into an infinite loop when faced with specially crafted inputs,
+CVE-2019-12415,a specially crafted document,None,'via XXE Processing' = loai: khong dua vao AV (mo ho)
+CVE-2020-15250,None,the system's temporary directory is shared between all users on that system,khong co AV ro rang
+CVE-2020-1695,None,improper input validation results in returning an illegal header that integrates into the server's response,RC dang CWE-like (mo ho)
+CVE-2020-1957,a specially crafted request,None,
+CVE-2020-26217,manipulating the processed input stream,None,
+CVE-2021-20218,a malicious pod/container,None,mo ho
+CVE-2021-23899,crafted input,may emit closing SCRIPT tags and CDATA section delimiters,
+CVE-2021-27582,HTTP request parameters,unsafe usage of the @ModelAttribute annotation during the OAuth authorization flow,sau 'This arises due to'
+CVE-2021-28164,URIs that contain %2e or %2e%2e segments,default compliance mode allows requests with URIs that contain %2e or %2e%2e segments to access protected resources,RC/AV chong cheo: mo ho
+CVE-2021-31409,submitting malicious email addresses,Unsafe validation RegEx in EmailValidator component,
+CVE-2021-31684,a crafted web request,None,
+CVE-2021-42392,a JNDI driver name and a URL leading to a LDAP or RMI servers || the H2 Console,takes as parameters the class name of the driver and URL of the database,
