@@ -17,3 +17,7 @@ resource/VFContentJson/
 corenlp_build/
 repro/phase1/jars/
 repro/phase1/data/maven_cache.json
+
+# Phase 3: du lieu sinh ra (lon, tai tao duoc bang script)
+repro/phase3/data/*
+!repro/phase3/data/gt_in_corpus.csv
