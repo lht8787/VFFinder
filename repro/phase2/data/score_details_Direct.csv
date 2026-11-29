@@ -53,7 +53,7 @@ CVE-2018-8010,draft,av,file/ftp/http protocols,"Uploading or supplying a malicio
 CVE-2019-12402,draft,rc,can get into an infinite loop when faced with specially crafted inputs,Flaw in the file name encoding algorithm logic that leads to an infinite loop condition when handling specific inputs.,0,0.176
 CVE-2019-12415,draft,av,XML External Entity (XXE) Processing,Supplying a specially crafted Microsoft Excel document to be converted using the XSSFExportToXml tool.,0,0.0
 CVE-2020-26217,draft,av,manipulating the processed input stream,Manipulating the processed input stream,1,1.0
-CVE-2021-23899,draft,rc,may emit closing SCRIPT tags and CDATA section delimiters,,0,0.0
+CVE-2021-23899,draft,rc,may emit closing SCRIPT tags and CDATA section delimiters,"Improper sanitization or handling of input containing closing SCRIPT tags and CDATA section delimiters, allowing them to be emitted in the output.",0,0.467
 CVE-2021-27582,draft,rc,unsafe usage of the @ModelAttribute annotation during the OAuth authorization flow,"Lack of proper input filtering or attribute disabling (such as using @InitBinder with setDisallowedFields), allowing user-controlled HTTP parameters to be automatically bound to backend data models. || Unsafe usage of the @ModelAttribute annotation affecting an authorizationRequest",0,0.143
 CVE-2021-31409,draft,av,submitting malicious email addresses,Submitting malicious email addresses to the EmailValidator component,1,0.667
 CVE-2021-31409,draft,rc,Unsafe validation RegEx,Unsafe validation RegEx,1,1.0

@@ -4,7 +4,7 @@ import json, re
 
 NONE_RE = re.compile(r"^(none|n/?a|null|nil|not (specified|mentioned|provided|available|applicable|found|stated)|"
                      r"no (attack vector|root cause|information))\b", re.I)
-KEY_RE = re.compile(r"(attack\s*vector|root\s*cause|impact)\s*:\s*", re.I)
+KEY_RE = re.compile(r"(attack\s*vectors?|root\s*causes?|impact)\s*:\s*", re.I)   # chap nhan ca so nhieu (Root Causes:)
 
 
 def find_bracket_closure(s):
@@ -38,7 +38,7 @@ def parse_answer(text):
     if blk:
         try:
             d = json.loads(blk)
-            low = {k.strip().lower(): v for k, v in d.items()}
+            low = {re.sub(r"s$", "", k.strip().lower()): v for k, v in d.items()}
             return _items(low.get("attack vector")), _items(low.get("root cause")), True
         except Exception:
             pass
@@ -48,7 +48,7 @@ def parse_answer(text):
         av, rc = [], []
         for i, m in enumerate(ms):
             seg = t2[m.end(): ms[i + 1].start() if i + 1 < len(ms) else len(t2)]
-            key = re.sub(r"\s+", " ", m.group(1).lower())
+            key = re.sub(r"s$", "", re.sub(r"\s+", " ", m.group(1).lower()))
             if key == "attack vector":
                 av += _items(seg)
             elif key == "root cause":

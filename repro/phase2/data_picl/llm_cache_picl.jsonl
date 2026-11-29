@@ -198,3 +198,51 @@
 {"k": "1670a8cc6c607fb62133acc236723356719b4909520314013aff7d1a6601a103", "v": "```json\n{\"Root Cause\": \"None\", \"Attack Vector\": \"Applications using the interpolation defaults with untrusted configuration values\"}\n```"}
 {"k": "229c38c5825a878f313f1047b17daccac1fc363d58a876b5f0bd2b98faac91ab", "v": "{\"Root Cause\": \"Problematic interpolators enabled by default\", \"Attack Vector\": \"None\"}"}
 {"k": "f2e1ed58427b7e6e734f1c10002ba237be7c0968422859205565e774ba3cf175", "v": "{\"Root Cause\": \"stack overflow in the XML.toJSONObject component\", \"Attack Vector\": \"crafted JSON or XML data\"}"}
+{"k": "0dfcda3295f317cc8757a40642794ef3b2b7f5d3029f254f1e5d8ed316bf4370", "v": "{\"Root Cause\": \"does not properly restrict ContainerServlets in the Manager application\", \"Attack Vector\": \"using an untrusted web application to access the Manager application's functionality\"}"}
+{"k": "999922eda5bb0810872ea4f551c5335cd3bc7051633a954e1c3dd63a1fb9edc9", "v": "```json\n{\"Root Cause\": \"does not properly restrict the request-header size\", \"Attack Vector\": \"a large amount of header data\"}\n```"}
+{"k": "eb7a5df0163b5833a073428d992e918df5d734cbe324ed5ac158bd019bb5013f", "v": "```json\n{\"Root Cause\": \"does not ensure that X509HostnameVerifier is not null\", \"Attack Vector\": \"vectors involving hostname verification\"}\n```"}
+{"k": "72f96d68b04182b74a56829cb333a1efb240bba24fe6dc995729aebc20fc2a89", "v": "{\"Root Cause\": \"None\", \"Attack Vector\": \"crafted Content-Type header\"}"}
+{"k": "59b208821d74b0fd81c25f17f77d2669da37157f5f2af077ea6e4af11c5b86ee", "v": "{\"Root Cause\": \"None\", \"Attack Vector\": \"crafted XML data\"}"}
+{"k": "029e77805c359694c1f20d52227c70e9c63fc984787bed98f2dbf123998a9eb7", "v": "{\"Root Cause\": \"None\", \"Attack Vector\": \"leveraging use of CryptoMapper as the default encryption provider\"}"}
+{"k": "0411223fb5ee18198a4892d693feaf06526109c87c21c251f0e41509c1ad8839", "v": "```json\n{\"Root Cause\": \"None\", \"Attack Vector\": \"timing attack against the password hash comparison\"}\n```"}
+{"k": "daad995f0bdb3d14eedff4c192268ebb09f532c1880f451ee649a368f6455f6b", "v": "```json\n{\"Root Cause\": \"The setGlobalContext method in ResourceLinkFactory.java does not consider whether callers are authorized.\", \"Attack Vector\": \"A remote authenticated user via a web application that sets a crafted global context.\"}\n```"}
+{"k": "579192f5c58ed7e0a925cac30325d723cf8d40013522c191abd61ffb4dc1f492", "v": "```json\n{\"Root Cause\": \"None\", \"Attack Vector\": \"submitting a specially crafted input a tag that supports style with active content\"}\n```"}
+{"k": "94991ce1f49307296d6f11882a1cf22518d24373c0fb232bfe7052c061848d9b", "v": "{\"Root Cause\": \"None\", \"Attack Vector\": \"None\"}"}
+{"k": "bf2cf9f893af4510ae60acfe9c90da279feaf8fa9f67e9daf8cf8fbc70310cdf", "v": "```json\n{\"Root Cause\": \"None\", \"Attack Vector\": \"a null value for a URL field\"}\n```"}
+{"k": "af9e6cd35fbc5aa61771f0078087213df3d0a7426a3fb56faf2b208bf45bf860", "v": "```json\n{\"Root Cause\": \"Improper evaluation of user input as Spring SpEL (Spring Expression Language) expressions in whitelabel views\", \"Attack Vector\": \"Crafting a malicious value for the response_type parameter in an authorization request\"}\n```"}
+{"k": "4b63595a1445de1f5dea05fa1e851ab567b73e59ae69f8b190e4d51f4e308b73", "v": "{\"Root Cause\": \"an archive entry that is mishandled during extraction\", \"Attack Vector\": \"a ../ (dot dot slash) in an archive entry\"}"}
+{"k": "6578bbc9c661f2e24afa13bfb85a834304a920003cfa1fa927b71784863026ff", "v": "{\"Root Cause\": \"None\", \"Attack Vector\": \"None\"}"}
+{"k": "52f5d59565fb0c3320b932a670875509f6688f9a366d6389074238f816408f22", "v": "{\"Root Cause\": \"None\", \"Attack Vector\": \"publishing messages with size greater than allowed maximum message size limit using AMQP protocols 0-8, 0-9 or 0-91\"}"}
+{"k": "22fa4dd004874e273c92110ba9864c6ff56437d8b29ab3e5cfaeb3054159a83e", "v": "{\"Root Cause\": \"None\", \"Attack Vector\": \"None\"}"}
+{"k": "3bacdef29e13db9ff914c7c1a8a1394ff3409b7ab43539bd71d45af23db9c4a6", "v": "{\"Root Cause\": \"None\", \"Attack Vector\": \"None\"}"}
+{"k": "b64cb61ba3c9f8cd3f9f9c2e9b3efcd1a80b470408dcb4ad01cae3264d60e8e0", "v": "{\"Root Cause\": \"Polymorphic Typing issue\", \"Attack Vector\": \"None\"}"}
+{"k": "eb666d0190aa5ef942f38261b73527b3c2445982e75c9b1e7b2163fb777b92c3", "v": "{\"Root Cause\": \"None\", \"Attack Vector\": \"None\"}"}
+{"k": "02092a4ca300b6c5ae47082e61bf79395c686e0d3d8172900fcaeb4ab56e4c22", "v": "{\"Root Cause\": \"Missing output sanitization in default RouteNotFoundError view\", \"Attack Vector\": \"crafted URL\"}"}
+{"k": "b77e2d78f072155ac4ce2cd63ed0602440d1c79e53eb3498f6b26d137293e482", "v": "```json\n{\"Root Cause\": \"None\", \"Attack Vector\": \"a specially crafted HTTP request\"}\n```"}
+{"k": "c11130cb5728a18999735678e487ee3e50ea26d581412bbfa6a42817bfdaa53b", "v": "OUTPUT:{\"Root Cause\": \"HttpUtils#getURLConnection method disables explicitly hostname verification for HTTPS connections\", \"Attack Vector\": \"man-in-the-middle attacks\"}"}
+{"k": "137688364339e5ceeda5e03b4f05f73e0c5e3cc83ba95ee94efb2a4d0fb003be", "v": "```json\n{\"Root Cause\": \"None\", \"Attack Vector\": \"using the respective Calcite adapters to connect with Druid and Splunk\"}\n```"}
+{"k": "fcf0726f7340d75cae4465cdedf7377d924466e412ab90ce7345b13460e1c360", "v": "```json\n{\"Root Cause\": \"None\", \"Attack Vector\": \"None\"}\n```"}
+{"k": "e80db57ce44dcc522157b73e2ac0e5d51d9582f23ea8fa6f6ed9f46a53051b0a", "v": "{\"Root Cause\": \"None\", \"Attack Vector\": \"None\"}"}
+{"k": "96ec8dd33e87dfecb3627aeaf79972d9c0370f5e77485f23ef536d601ed7e1fa", "v": "{\"Root Cause\": \"restful apis concatenate os command with the user input string without any protection or validation\", \"Attack Vector\": \"sending crafted user input to vulnerable restful apis\"}"}
+{"k": "37a878c62c1cc8a4be63434be63364c862d5f18ea35a44af393e5f73cbc8d1fc", "v": "{\"Root Cause\": \"None\", \"Attack Vector\": \"None\"}"}
+{"k": "4bb610a52a67f44727bf1321964e199919d17edb553ef464b33b0933e6725d93", "v": "```json\n{\"Root Cause\": \"The OpenBSDBCrypt.checkPassword utility method compared incorrect data when checking the password.\", \"Attack Vector\": \"Providing an incorrect password that matches due to the flawed data comparison.\"}\n```"}
+{"k": "abe9742fb8b3bc5f499656ab452b6f78c8010b121f3d7966e1e7fc5623f2db73", "v": "```json\n{\"Root Cause\": \"Improper restriction of XML external entity reference\", \"Attack Vector\": \"Processing maliciously crafted Dmoz parser input containing XML external entities\"}\n```"}
+{"k": "b6738815fd7fb0ec1d46c5e78303d3e64096b28ee508aa80d43376323df0bbee", "v": "{\"Root Cause\": \"None\", \"Attack Vector\": \"None\"}"}
+{"k": "8623268c9d9cb9c45364454b9df87e503bab1d7268fe96447c2d2c868b5342ef", "v": "```json\n{\"Root Cause\": \"None\", \"Attack Vector\": \"None\"}\n```"}
+{"k": "cc860a0d12384b671f811120643abcacd2f64e419af3fcfe74b06465f34a1193", "v": "{\"Root Cause\": \"None\", \"Attack Vector\": \"None\"}"}
+{"k": "96c761a4bbb8c9e7a29d2440339ce9468bc78412154ca25f1e95a40a8360916c", "v": "```json\n{\"Root Cause\": \"None\", \"Attack Vector\": \"None\"}\n```"}
+{"k": "0dac18d143198d49e31d9850e7a66d24496bfdbedb1bca901cca67b73d864a5a", "v": "{\"Root Cause\": \"use of the File.createTempFile which creates a file inside of the system temporary directory with the permissions: -rw-r--r--\", \"Attack Vector\": \"None\"}"}
+{"k": "bae7100b8b133602544012ee390254e93e1953f9f1ccee64670b041d3ee75856", "v": "{\"Root Cause\": \"None\", \"Attack Vector\": \"None\"}"}
+{"k": "47e72d1f92f3c95906efb434a1be23b1341c1bd50867265f783737d91a619a6d", "v": "```json\n{\"Root Cause\": \"None\", \"Attack Vector\": \"None\"}\n```"}
+{"k": "ae92ddacce983c241a9c1aa722766405fee5bfd4840e985dd21bb60f4ecb19aa", "v": "{\"Root Cause\": \"improper input string handled by FileNameUtils.normalize\", \"Attack Vector\": \"invoking the method FileNameUtils.normalize with an improper input string\"}"}
+{"k": "9fadfc17d1f81969cda0d81e39e4045ab03f5e00463d308ce05d3abca89aa631", "v": "{\"Root Cause\": \"None\", \"Attack Vector\": \"carefully crafted PDF file\"}"}
+{"k": "b0b4a00747055292c8059480dbda0a227442a975793f02db3b3d1f092ac81670", "v": "{\"Root Cause\": \"None\", \"Attack Vector\": \"None\"}"}
+{"k": "1fb7230ca1685bb78814a946e7dc1a05813309f79c031891c294dc5dc989c704", "v": "```json\n{\"Root Cause\": \"fails to check that the signature is non-zero\", \"Attack Vector\": \"forge signatures on arbitrary messages\"}\n```"}
+{"k": "416cf0b646f6347f694fde83c68c420e0c14754d2286a8f7f350915bce124901", "v": "{\"Root Cause\": \"partial path traversal\", \"Attack Vector\": \"Apache Karaf obr:* commands and run goal on the karaf-maven-plugin\"}"}
+{"k": "afd66030d92886a17540c1b73815361b24f40b4cc27e4c1dadfd8113d28a3f7b", "v": "```json\n{\"Root Cause\": \"None\", \"Attack Vector\": \"None\"}\n```"}
+{"k": "86d62eda501556a0c50e50d76ea02f2a175043e9f38f71c9e409a97a783ffeb0", "v": "{\"Root Cause\": \"None\", \"Attack Vector\": \"None\"}"}
+{"k": "f052d1a1de4034f984d0bac61353223f4b2af48c0384df85c1e29eadd62d2688", "v": "```json\n{\"Root Cause\": \"None\", \"Attack Vector\": \"None\"}\n```"}
+{"k": "62349eb767f449ac7d66823393b0d5bb28a16f0ab02faed2f540c127981e9624", "v": "{\"Root Cause\": \"Lack of proper exception handling while parsing a ZIP file\", \"Attack Vector\": \"Supplying a specially crafted ZIP file to be parsed by the application\"}"}
+{"k": "7bea1838d0d18f0648c4118221a9e8ec4243a6baf6c71bce96155d359bc2c55f", "v": "```json\n{\"Root Cause\": \"None\", \"Attack Vector\": \"None\"}\n```"}
+{"k": "44f195f9ba032ac17577b47d6fc60804660ab06f419d4dbd9741ccaa95ca03e0", "v": "{\"Root Cause\": \"The code does not have any limit to the nesting of arrays or objects.\", \"Attack Vector\": \"Providing JSON input with deeply nested arrays or objects containing '[' or '{' characters.\"}"}
+{"k": "e0780c4050a12034ba711044212bf8a4bb9de6d124599da6bff11c98d739000a", "v": "```json\n{\"Root Cause\": \"Recursive parsing of nested arrays and objects without depth limitation\", \"Attack Vector\": \"Providing input with excessive nesting of arrays and objects\"}\n```"}

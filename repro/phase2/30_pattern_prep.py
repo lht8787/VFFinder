@@ -230,6 +230,7 @@ def main():
     ap.add_argument("--corenlp-dir"); ap.add_argument("--port", type=int, default=9000)
     ap.add_argument("--no-start", action="store_true", help="server da chay san")
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--extra-from", help="jsonl co cve+description: them cau cua CVE CHUA co nhan (chi de truy van, khong vao kho demo)")
     ap.add_argument("--selftest", action="store_true")
     a = ap.parse_args()
     if a.selftest:
@@ -237,6 +238,11 @@ def main():
     out = pathlib.Path(a.out); out.mkdir(parents=True, exist_ok=True)
     gold = load_gold(a.indep, a.draft)
     entries = [(cve, s) for cve in sorted(gold) for s in nltk.sent_tokenize(gold[cve])]
+    if a.extra_from:
+        for l in open(a.extra_from, encoding="utf-8"):
+            d = json.loads(l)
+            if d["cve"] not in gold:
+                entries += [(d["cve"], x) for x in nltk.sent_tokenize(d["description"])]
     if a.limit:
         entries = entries[:a.limit]
     proc = None if a.no_start else start_server(a.corenlp_dir, a.port, out / "corenlp_server.log")
