@@ -31,6 +31,8 @@ ap.add_argument("--model", default="sentence-transformers/all-MiniLM-L6-v2")
 ap.add_argument("--theta", default="0.5,0.6,0.7,0.8,0.9"); ap.add_argument("--main-theta", type=float, default=0.7)
 ap.add_argument("--fields", default="name,vars,strings,comments,caller,inlined")
 ap.add_argument("--soft-prio", action="store_true", help="bonus: tang uu tien 2 cho ham co lop khop chinh xac, tang 1 cho lop co >=2 tu va TAT CA tu cua ten lop nam trong mo ta");
+ap.add_argument("--hybrid", type=float, default=0.0, help="bonus: truy van = MO TA DAY DU, thuc the thuoc A&R duoc nhan trong so (1+HYBRID)");
+ap.add_argument("--no-idf", action="store_true", help="ablation RQ4-iv: bo trong so IDF (chi dung tan suat tu)");
 ap.add_argument("--no-priority", action="store_true"); ap.add_argument("--fallback", choices=["full", "none"], default="full")
 ap.add_argument("--ties", choices=["pessimistic", "average", "optimistic"], default="pessimistic")
 ap.add_argument("--common", action="store_true", help="chi danh gia tren CVE co mat o MOI phuong phap")
@@ -126,6 +128,8 @@ df = Counter()
 for t in desc.values():
     df.update({stem(w) for w in words(t)})
 N = len(desc); idf = lambda s: math.log((N + 1) / (df.get(s, 0) + 1)) + 1
+if a.no_idf:
+    idf = lambda s: 1.0
 
 # ---------- tai kho ham ----------
 corpora, surf = {}, defaultdict(Counter)
@@ -217,7 +221,12 @@ for r in rows:
             fallbacks[mname] += 1
             text = r["description"] if a.fallback == "full" else ""
         tf = Counter(stem(w) for w in words(text))
-        ents = sorted(tf); W = np.array([tf[e] * idf(e) for e in ents], dtype=np.float32)
+        if a.hybrid > 0:
+            tfd = Counter(stem(w) for w in words(r["description"]))
+            ents = sorted(set(tf) | set(tfd))
+            W = np.array([(tfd.get(e, 0) or tf.get(e, 0)) * idf(e) * (1 + a.hybrid * (e in tf)) for e in ents], dtype=np.float32)
+        else:
+            ents = sorted(tf); W = np.array([tf[e] * idf(e) for e in ents], dtype=np.float32)
         B = np.zeros((len(ents), nf), dtype=np.float32)
         if M.nnz:
             starts = M.indptr[:-1][nz]
