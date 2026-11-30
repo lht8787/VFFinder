@@ -1,0 +1,38 @@
+
+=== CVE-2018-1263 | jar: org.springframework.integration__spring-integration-zip-1.0.1.RELEASE.jar | 29 ham trong kho ===
+Addresses partial fix in CVE-2018-1261. Pivotal spring-integration-zip, versions prior to 1.0.2, exposes an arbitrary file write vulnerability, that can be achieved using a specially crafted zip archive (affects other archives as well, bzip2, tar, xz, war, cpio, 7z), that holds path traversal filenames. So when the filename gets concatenated to the target extraction directory, the final path ends up outside of the target folder.
+Ham dich (dap an): org.springframework.integration.zip.transformer.UnZipTransformer.doZipTransform(Message)
+Ten lop goi y trong mo ta: khong co -> khong co danh sach uu tien
+
+Nguon truy van: picl (extract_pattern_ae_k2_all.jsonl)
+Thuc the truy van: Using a specially crafted zip archive (or other archives like bzip2, tar, xz, war, cpio, 7z) that holds path traversal filenames . filename gets concatenated to the target extraction directory . Lack of input validation or path traversal handling when processing archive filenames
+
+Top-10 (theta=0.7, uu tien lop, sim=minilm):
+ 1.         27.04  UnZipTransformer.doZipTransform(Message)   <== HAM DICH
+        vi sao: travers~travers(6.6), target~target(4.4), extract~extract(3.9)
+ 2.         26.53  UnZipResultSplitter.splitMessage(Message)
+        vi sao: filenam~filenam(13.1), path~path(6.8), zip~zip(3.5)
+ 3.         18.25  ZipTransformer.doZipTransform(Message)
+        vi sao: path~path(6.8), zip~zip(3.5), bzip~zip(3.1)
+ 4.         11.46  AbstractZipTransformer.setWorkDirectory(File)
+        vi sao: zip~zip(3.5), bzip~zip(3.1), directori~directori(3.0)
+ 5.         11.46  ZipTransformer.createZipEntrySource(Object, Date, String, boolean)
+        vi sao: zip~zip(3.5), bzip~zip(3.1), directori~directori(3.0)
+ 6.          9.68  AbstractZipTransformerParser.parseTransformer(Element, ParserContext, BeanDefinitionBuilder)
+        vi sao: zip~zip(3.5), process~process(3.1), bzip~zip(3.1)
+ 7.          9.42  SpringZipUtils.isValid(File)
+        vi sao: zip~zip(3.5), bzip~zipfil(3.2), valid~valid(2.6)
+ 8.          8.46  ZipTransformer.setUseFileAttributes(boolean)
+        vi sao: zip~zip(3.5), bzip~zip(3.1), use~use(1.9)
+ 9.          6.60  SpringZipUtils.pack(Collection, OutputStream, int)
+        vi sao: zip~zip(3.5), bzip~zip(3.1)
+10.          6.60  ZipTransformer.deleteFile(Object)
+        vi sao: zip~zip(3.5), bzip~zip(3.1)
+
+Hang ham dich: 1 / 29   (hang bi quan khi dong diem)
+
+So sanh cau hinh tren cung CVE (hang ham dich, nho hon = tot):
+  cau hinh chinh                             -> 1
+  tat uu tien lop                            -> 1
+  khop chuoi chinh xac (khong embedding)     -> 1
+  dung toan bo mo ta                         -> 1

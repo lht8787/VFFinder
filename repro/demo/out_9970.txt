@@ -1,0 +1,42 @@
+/home/thien/miniconda3/envs/vffinder/lib/python3.10/site-packages/torch/cuda/__init__.py:228: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12030). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /__w/pytorch/pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+
+=== CVE-2014-9970 | jar: org.jasypt__jasypt-1.9.1.jar | 666 ham trong kho ===
+jasypt before 1.9.2 allows a timing attack against the password hash comparison.
+Ham dich (dap an): org.jasypt.digest.StandardByteDigester.matches(byte[],byte[])
+Ten lop goi y trong mo ta: khong co -> khong co danh sach uu tien
+
+Nguon truy van: picl (extract_pattern_ae_k2_all.jsonl)
+Thuc the truy van: timing attack against the password hash comparison
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2901.91it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Top-10 (theta=0.7, uu tien lop, sim=minilm):
+ 1.         12.16  StandardStringDigester.digest(String)
+        vi sao: hash~hash(4.4), time~time(4.1), password~password(3.7)
+ 2.         12.16  PooledStringDigester.setIterations(int)
+        vi sao: hash~hash(4.4), time~time(4.1), password~password(3.7)
+ 3.         12.16  StandardByteDigester.setIterations(int)
+        vi sao: hash~hash(4.4), time~time(4.1), password~password(3.7)
+ 4.         12.16  PooledByteDigester.setIterations(int)
+        vi sao: hash~hash(4.4), time~time(4.1), password~password(3.7)
+ 5.         12.16  DigesterConfig.getIterations()
+        vi sao: hash~hash(4.4), time~time(4.1), password~password(3.7)
+ 6.         12.16  StandardStringDigester.setIterations(int)
+        vi sao: hash~hash(4.4), time~time(4.1), password~password(3.7)
+ 7.          9.40  StandardPBEStringEncryptor.encrypt(String)
+        vi sao: time~time(4.1), password~password(3.7), attack~attack(1.6)
+ 8.          9.40  StandardPBEBigDecimalEncryptor.encrypt(BigDecimal)
+        vi sao: time~time(4.1), password~password(3.7), attack~attack(1.6)
+ 9.          9.40  StandardPBEBigIntegerEncryptor.encrypt(BigInteger)
+        vi sao: time~time(4.1), password~password(3.7), attack~attack(1.6)
+10.          9.40  StandardPBEByteEncryptor.encrypt(byte[])
+        vi sao: time~time(4.1), password~password(3.7), attack~attack(1.6)
+
+Hang ham dich: 48 / 666   (hang bi quan khi dong diem)
+
+So sanh cau hinh tren cung CVE (hang ham dich, nho hon = tot):
+  cau hinh chinh                             -> 48
+  tat uu tien lop                            -> 48
+  khop chuoi chinh xac (khong embedding)     -> 199
+  dung toan bo mo ta                         -> 80
