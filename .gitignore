@@ -21,3 +21,6 @@ repro/phase1/data/maven_cache.json
 # Phase 3: du lieu sinh ra (lon, tai tao duoc bang script)
 repro/phase3/data/*
 !repro/phase3/data/gt_in_corpus.csv
+
+# Phase 4: cache embedding (tai tao duoc); giu lai cac ranks_*.csv
+repro/phase4/data/vocab_emb.npz
