@@ -24,3 +24,4 @@ repro/phase3/data/*
 
 # Phase 4: cache embedding (tai tao duoc); giu lai cac ranks_*.csv
 repro/phase4/data/vocab_emb.npz
+repro/demo/word_emb.npz

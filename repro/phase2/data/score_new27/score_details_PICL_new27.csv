@@ -1,0 +1,46 @@
+cve,src,type,gold,pred,coverage,jsi
+CVE-2021-29425,indep,av,invoking the method FileNameUtils.normalize with an improper input string,invoking the method FileNameUtils.normalize with an improper input string,1,1.0
+CVE-2021-29425,indep,rc,the result would be the same value,improper input string handled by FileNameUtils.normalize,0,0.0
+CVE-2021-43570,indep,rc,The verify function in the Stark Bank Java ECDSA library (ecdsa-java) 1.0.0 fails to check that the signature is non-zero,fails to check that the signature is non-zero,0,0.357
+CVE-2020-28052,indep,av,incorrect passwords,Providing an incorrect password that matches due to the flawed data comparison.,1,0.25
+CVE-2020-28052,indep,rc,The OpenBSDBCrypt.checkPassword utility method compared incorrect data when checking the password,The OpenBSDBCrypt.checkPassword utility method compared incorrect data when checking the password.,1,1.0
+CVE-2013-4366,indep,av,vectors involving hostname verification,vectors involving hostname verification,1,1.0
+CVE-2013-4366,indep,rc,does not ensure that X509HostnameVerifier is not null,does not ensure that X509HostnameVerifier is not null,1,1.0
+CVE-2021-31812,indep,av,a carefully crafted PDF file,carefully crafted PDF file,1,1.0
+CVE-2021-31812,indep,rc,infinite loop while loading the file,,0,0.0
+CVE-2022-24615,indep,av,a specially crafted ZIP file,Supplying a specially crafted ZIP file to be parsed by the application,1,0.571
+CVE-2022-24615,indep,rc,throw various uncaught exceptions while parsing,Lack of proper exception handling while parsing a ZIP file,0,0.2
+CVE-2019-14540,indep,rc,Polymorphic Typing issue; related to com.zaxxer.hikari.HikariConfig,Polymorphic Typing issue,0,0.375
+CVE-2023-1370,indep,av,nesting too many of them,Providing JSON input with deeply nested arrays or objects containing '[' or '{' characters. || Providing input with excessive nesting of arrays and objects,0,0.091
+CVE-2023-1370,indep,rc,does not have any limit to the nesting of such arrays or objects; parsing of nested arrays and objects is done recursively,The code does not have any limit to the nesting of arrays or objects. || Recursive parsing of nested arrays and objects without depth limitation,0,0.6
+CVE-2020-1956,indep,av,user input string,sending crafted user input to vulnerable restful apis,0,0.25
+CVE-2020-1956,indep,rc,restful apis which will concatenate os command with the user input string; without any protection or validation,restful apis concatenate os command with the user input string without any protection or validation,1,1.0
+CVE-2014-7808,indep,rc,use of CryptoMapper as the default encryption provider,,0,0.0
+CVE-2019-25027,indep,av,crafted URL,crafted URL,1,1.0
+CVE-2019-25027,indep,rc,Missing output sanitization in default RouteNotFoundError view,Missing output sanitization in default RouteNotFoundError view,1,1.0
+CVE-2016-0763,indep,av,a web application that sets a crafted global context,A remote authenticated user via a web application that sets a crafted global context.,1,0.6
+CVE-2016-0763,indep,rc,does not consider whether ResourceLinkFactory.setGlobalContext callers are authorized,The setGlobalContext method in ResourceLinkFactory.java does not consider whether callers are authorized.,1,0.75
+CVE-2022-22932,indep,av,entry is set by user,Apache Karaf obr: commands and run goal on the karaf-maven-plugin,0,0.0
+CVE-2022-22932,indep,rc,partial path traversal,partial path traversal,1,1.0
+CVE-2016-10006,indep,av,submitting a specially crafted input a tag that supports style with active content,submitting a specially crafted input a tag that supports style with active content,1,1.0
+CVE-2011-3376,indep,av,using an untrusted web application to access the Manager application's functionality,using an untrusted web application to access the Manager application's functionality,1,1.0
+CVE-2011-3376,indep,rc,does not properly restrict ContainerServlets in the Manager application,does not properly restrict ContainerServlets in the Manager application,1,1.0
+CVE-2020-13933,indep,av,a specially crafted HTTP request,a specially crafted HTTP request,1,1.0
+CVE-2018-8030,indep,av,publish messages with size greater than allowed maximum message size limit (100MB by default),"publishing messages with size greater than allowed maximum message size limit using AMQP protocols 0-8, 0-9 or 0-91",0,0.438
+CVE-2012-2733,indep,av,a large amount of header data,a large amount of header data,1,1.0
+CVE-2012-2733,indep,rc,does not properly restrict the request-header size,does not properly restrict the request-header size,1,1.0
+CVE-2021-23901,indep,rc,XML external entity (XXE) injection vulnerability,Improper restriction of XML external entity reference,0,0.333
+CVE-2014-2296,indep,av,crafted XML data,crafted XML data,1,1.0
+CVE-2014-2296,indep,rc,XML external entity (XXE) vulnerability,,0,0.0
+CVE-2021-28168,indep,rc,use of the File.createTempFile which creates a file inside of the system temporary directory with the permissions: -rw-r--r--,use of the File.createTempFile which creates a file inside of the system temporary directory with the permissions: -rw-r--r--,1,1.0
+CVE-2014-9970,indep,av,timing attack,timing attack against the password hash comparison,1,0.4
+CVE-2014-9970,indep,rc,password hash comparison,,0,0.0
+CVE-2020-13955,indep,av,man-in-the-middle attacks,man-in-the-middle attacks || using the respective Calcite adapters to connect with Druid and Splunk,1,0.3
+CVE-2020-13955,indep,rc,HttpUtils#getURLConnection method disables explicitly hostname verification for HTTPS connections,HttpUtils#getURLConnection method disables explicitly hostname verification for HTTPS connections,1,1.0
+CVE-2014-0050,indep,av,crafted Content-Type header,crafted Content-Type header,1,1.0
+CVE-2014-0050,indep,rc,bypasses a loop's intended exit conditions,,0,0.0
+CVE-2016-4465,indep,av,a null value for a URL field,a null value for a URL field,1,1.0
+CVE-2018-1002200,indep,av,a ../ (dot dot slash) in an archive entry,a ../ (dot dot slash) in an archive entry,1,1.0
+CVE-2018-1002200,indep,rc,directory traversal; mishandled during extraction,an archive entry that is mishandled during extraction,0,0.333
+CVE-2016-4977,indep,av,crafting of the value for response_type,Crafting a malicious value for the response_type parameter in an authorization request,1,0.5
+CVE-2016-4977,indep,rc,the response_type parameter value was executed as Spring SpEL,Improper evaluation of user input as Spring SpEL (Spring Expression Language) expressions in whitelabel views,0,0.133
