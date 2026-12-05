@@ -1,0 +1,51 @@
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+In VPV, When invoking the method FileNameUtils.normalize with an improper input string, the result would be the same value, thus possibly providing access to files in the parent directory, but not further above (thus "limited" VT), if the calling code would use the result to construct a path value.
+The verify function in the Stark Bank Java ECDSA library VPV fails to check that the signature is non-zero, which allows ATTACKER to forge signatures on arbitrary messages.
+An issue was discovered in Legion of the VPV.
+The OpenBSDBCrypt.checkPassword utility method compared incorrect data when checking the password, allowing incorrect passwords to indicate they were matching with previously hashed ones that were different.
+COMP in VPV does not ensure that X509HostnameVerifier is not null, which allows ATTACKER to have unspecified impact via vectors involving VT.
+In Apache PDFBox, a carefully crafted PDF file can trigger an infinite loop while loading the file.
+This issue affects VPV versions.
+VPV can throw various uncaught exceptions while parsing a specially crafted ZIP file, which could result in an application crash.
+This could be used to mount a VT against services that use zip4j library.
+A Polymorphic Typing issue was discovered in VPV.
+It is related to com.zaxxer.hikari.HikariConfig.
+[Json-smart](https://netplex.github.io/json-smart/) is a performance focused, JSON processor lib.When reaching a ‘[‘ or ‘{‘ character in the JSON input, the code parses an array or an object respectively.It was discovered that the code does not have any limit to the nesting of such arrays or objects.
+Since the parsing of nested arrays and objects is done recursively, nesting too many of them can cause a stack exhaustion (stack overflow) and crash the software.
+VPV, and releases up to 2.6.5 and 3.0.1 has some restful apis which will concatenate os command with the user input string, a user is likely to be able to execute any os command without any protection or validation.
+VPV make it easier for ATTACKER to defeat a cryptographic protection mechanism and predict encrypted URLs by leveraging use of CryptoMapper as the default encryption provider.
+Missing output sanitization in COMP in VPV (Vaadin 10.0.0 through 10.0.13), and 1.1.0 through 1.4.2 (Vaadin 11.0.0 through 13.0.5) allows ATTACKER to execute malicious JavaScript via crafted URL
+The setGlobalContext method in COMP in VPV does not consider whether ResourceLinkFactory.setGlobalContext callers are authorized, which allows remote authenticated users to VT intended SecurityManager restrictions and read or write to arbitrary application data, or cause a denial of service (application disruption), via a web application that sets a crafted global context.
+Apache Karaf obr:* commands and run goal on the karaf-maven-plugin have partial VT which allows to break out of expected folder.
+The risk is low as obr:* commands are not very used and the entry is set by user.
+This has been fixed in revision: https://gitbox.apache.org/repos/asf?p=karaf.git;h=36a2bc4 https://gitbox.apache.org/repos/asf?p=karaf.git;h=52b70cf Mitigation: Apache Karaf users should upgrade VPV or later as soon as possible, or use correct path.
+JIRA Tickets: https://issues.apache.org/jira/browse/KARAF-7326
+In VPV, by submitting a specially crafted input a tag that supports style with active content, you could VT the library protections and supply executable code.
+The impact is VT.
+COMP in VPV does not properly restrict ContainerServlets in the Manager application, which allows local users to gain privileges by using an untrusted web application to access the Manager application's functionality.
+VPV, when using Apache Shiro, a specially crafted HTTP request may cause an VT.
+A VT was found in VPV when AMQP protocols 0-8, 0-9 or 0-91 are used to publish messages with size greater than allowed maximum message size limit (100MB by default).
+The broker crashes due to the defect.
+AMQP protocols VPV are not affected.
+COMP in the HTTP NIO connector in VPV does not properly restrict the request-header size, which allows remote ATTACKER to cause a VT (memory consumption) via a large amount of header data.
+An VT injection vulnerability was discovered in the Nutch DmozParser and is known to affect VPV.
+VT injection (also known as XXE) is a web security vulnerability that allows an ATTACKER to interfere with an application's processing of XML data.
+It often allows an ATTACKER to view files on the application server filesystem, and to interact with any back-end or external systems that the application itself can access.
+This issue is fixed in VPV.
+VT in COMP in Jasig CAS server VPV, when Google Accounts Integration is enabled, allows remote unauthenticated users to bypass authentication via crafted XML data.
+VPV and Eclipse Jersey 3.0.0 to 3.0.1 contains a local VT.
+This is due to the use of the File.createTempFile which creates a file inside of the system temporary directory with the permissions: -rw-r--r--.
+Thus the contents of this file are viewable by all other users locally on the system.
+As such, if the contents written is security sensitive, it can be disclosed to other local users.
+jasypt VPV allows a VT against the password hash comparison.
+HttpUtils#getURLConnection method disables explicitly VT for HTTPS connections making clients vulnerable to man-in-the-middle attacks.
+Calcite uses internally this method to connect with Druid and Splunk so information leakage may happen when using the respective Calcite adapters.
+The method itself is in a utility class so people may use it to create vulnerable HTTPS connections for other applications.
+From VPV onwards, the VT will be performed using the default JVM truststore.
+COMP in VPV, as used in Apache Tomcat, JBoss Web, and other products, allows remote ATTACKER to cause a VT (infinite loop and CPU consumption) via a crafted Content-Type header that bypasses a loop's intended exit conditions.
+The URLValidator class in VPV allows remote ATTACKER to cause a VT via a null value for a URL field.
+VPV is vulnerable to VT, allowing ATTACKER to write to arbitrary files via a ../ (dot dot slash) in an archive entry that is mishandled during extraction.
+This vulnerability is also known as 'VT'.
+When processing authorization requests using the whitelabel views in VPV, the response_type parameter value was executed as Spring SpEL which enabled a malicious user to trigger VT via the crafting of the value for response_type.

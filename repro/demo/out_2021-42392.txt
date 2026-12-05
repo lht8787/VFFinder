@@ -1,0 +1,38 @@
+
+=== CVE-2021-42392 | jar: com.h2database__h2-2.0.204.jar | 11656 ham trong kho ===
+The org.h2.util.JdbcUtils.getConnection method of the H2 database takes as parameters the class name of the driver and URL of the database. An attacker may pass a JNDI driver name and a URL leading to a LDAP or RMI servers, causing remote code execution. This can be exploited through various attack vectors, most notably through the H2 Console which leads to unauthenticated remote code execution.
+Ham dich (dap an): org.h2.util.JdbcUtils.getConnection(String,String,Properties)
+Ten lop goi y trong mo ta: ['JdbcUtils']
+
+Nguon truy van: picl (extract_pattern_ae_k2_all.jsonl)
+Thuc the truy van: Passing a JNDI driver name and a URL leading to a LDAP or RMI server . through various attack vectors, most notably through the H2 Console
+
+Top-10 (theta=0.7, uu tien lop, sim=minilm):
+ 1. [LOP]   12.74  JdbcUtils.getConnection(String, String, String, String, NetworkConnectionInfo)   <== HAM DICH
+        vi sao: jndi~jndi(4.8), driver~driver(4.8), url~url(3.2)
+ 2. [LOP]    7.96  JdbcUtils.loadUserClass(String)
+        vi sao: driver~driver(4.8), url~url(3.2)
+ 3. [LOP]    7.96  JdbcUtils.getDriver(String)
+        vi sao: driver~driver(4.8), url~url(3.2)
+ 4. [LOP]    7.96  JdbcUtils.load(String)
+        vi sao: driver~driver(4.8), url~url(3.2)
+ 5. [LOP]    7.96  JdbcUtils.getConnection(String, String, String, String)   <== HAM DICH
+        vi sao: driver~driver(4.8), url~url(3.2)
+ 6. [LOP]    2.59  JdbcUtils.deserializeUuid(byte[])
+        vi sao: server~server(2.6)
+ 7. [LOP]    0.00  JdbcUtils.isBuiltIn(String, String)
+        vi sao: -
+ 8. [LOP]    0.00  JdbcUtils.addDatabaseMetaData(SimpleResultSet, DatabaseMetaData)
+        vi sao: -
+ 9. [LOP]    0.00  JdbcUtils.closeSilently(Statement)
+        vi sao: -
+10. [LOP]    0.00  JdbcUtils.setOther(PreparedStatement, int, Value, JdbcConnection)
+        vi sao: -
+
+Hang ham dich: 1 / 11656   (hang bi quan khi dong diem)
+
+So sanh cau hinh tren cung CVE (hang ham dich, nho hon = tot):
+  cau hinh chinh                             -> 1
+  tat uu tien lop                            -> 4
+  khop chuoi chinh xac (khong embedding)     -> 1
+  dung toan bo mo ta                         -> 1

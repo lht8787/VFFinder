@@ -1,0 +1,21 @@
+Nhan vang: 27 CVE  (doc lap: 27, ra soat tu nhap: 0)
+
+=== PICL_new27 | TAT CA nhan vang ===
+         n   Coverage          [CI95]     JSI          [CI95]   Length  GoldLen
+AV      22       0.82 [0.64,0.95]    0.70 [0.56,0.85]      9.3      5.9
+RC      23       0.43 [0.22,0.65]    0.53 [0.35,0.70]      7.8      9.0
+AVG              0.63                    0.61                      8.6
+CVE nhan vang RONG: AV 5 (mo hinh cung tra rong: 2) | RC 4 (mo hinh cung tra rong: 4)
+
+=== PICL_new27 | chi 20 nhan DOC LAP cua ban ===
+         n   Coverage          [CI95]     JSI          [CI95]   Length  GoldLen
+AV      22       0.82 [0.64,0.95]    0.70 [0.56,0.85]      9.3      5.9
+RC      23       0.43 [0.22,0.65]    0.53 [0.35,0.70]      7.8      9.0
+AVG              0.63                    0.61                      8.6
+CVE nhan vang RONG: AV 5 (mo hinh cung tra rong: 2) | RC 4 (mo hinh cung tra rong: 4)
+
+--- Tham chieu Table 1 cua paper (Coverage AV RC AVG | Length AV RC AVG | JSI AV RC AVG) ---
+Direct (paper)   0.47 0.35 0.41 | 41.2 52.5 46.0 | 0.41 0.29 0.35
+S-ICL (paper)    0.58 0.55 0.56 | 31.4 35.7 33.5 | 0.56 0.53 0.54
+P-ICL (paper)    0.60 0.58 0.59 | 30.5 35.6 33.0 | 0.60 0.57 0.58
+Luu y: cac cot cua ban va cua paper KHONG so sanh truc tiep duoc (khac mo hinh, khac tap nhan, khac do dai nhan vang).

@@ -1,0 +1,61 @@
+cve,src,type,gold,pred,coverage,jsi
+CVE-2013-2067,indep,av,sending this request during completion of the login form,sending this request during completion of the login form,1,1.0
+CVE-2013-2067,indep,rc,does not properly handle the relationships between authentication requirements and sessions,does not properly handle the relationships between authentication requirements and sessions,1,1.0
+CVE-2014-0034,indep,av,invalid SAML token,via an invalid SAML token,1,0.75
+CVE-2014-0034,indep,rc,not properly validate SAML tokens,does not properly validate SAML tokens when caching is enabled,1,0.667
+CVE-2014-4172,indep,av,service parameter to validation/AbstractUrlBasedTicketValidator.java || pgtUrl parameter to validation/Cas20ServiceTicketValidator.java,the (1) service parameter to validation/AbstractUrlBasedTicketValidator.java or (2) pgtUrl parameter to validation/Cas20ServiceTicketValidator.java,1,0.778
+CVE-2015-1772,indep,av,crafted LDAP request,crafted LDAP request,1,1.0
+CVE-2015-1772,indep,rc,mishandles simple unauthenticated and anonymous bind configurations,mishandles simple unauthenticated and anonymous bind configurations,1,1.0
+CVE-2016-0779,indep,av,crafted serialized object,Sending a crafted serialized object,1,0.75
+CVE-2016-3094,indep,av,crafted authentication attempt,a crafted authentication attempt,1,1.0
+CVE-2016-5394,indep,rc,encoding done by the XSSAPI.encodeForJSString() method is not restrictive enough,the encoding done by the XSSAPI.encodeForJSString() method is not restrictive enough,1,1.0
+CVE-2017-9804,indep,rc,incomplete fix for S2-047 / CVE-2017-7672,Incomplete fix for S2-047 / CVE-2017-7672,1,1.0
+CVE-2018-1000134,indep,av,Providing valid username and empty password against servers that do not do additional validation,running in synchronous mode and sending an empty password || Providing valid username and empty password against servers,0,0.545
+CVE-2018-1000134,indep,rc,doesn't check for empty password when running in synchronous mode,process function in SimpleBindRequest class doesn't check for empty password when running in synchronous mode || servers that do not do additional validation as per https://tools.ietf.org/html/rfc4513#section-5.1.1,1,0.261
+CVE-2018-1273,indep,rc,improper neutralization of special elements,improper neutralization of special elements,1,1.0
+CVE-2018-1304,indep,rc,"The URL pattern of """" (the empty string) which exactly maps to the context root was not correctly handled","The URL pattern of """" (the empty string) mapping to the context root was not correctly handled when used as part of a security constraint definition.",0,0.6
+CVE-2018-20227,indep,av,../ in an entry in a ZIP archive,../ in an entry in a ZIP archive,1,1.0
+CVE-2019-10219,indep,rc,fails to properly sanitize payloads consisting of potentially malicious code in HTML comments and instructions,The SafeHtml validator annotation fails to properly sanitize payloads consisting of potentially malicious code in HTML comments and instructions.,1,0.786
+CVE-2020-13925,indep,rc,concatenates the API inputs into OS commands and then executes them on the server || misses necessary input validation,misses necessary input validation and concatenates the API inputs into OS commands and then executes them on the server,1,1.0
+CVE-2020-1926,indep,rc,used a non constant time comparison,non constant time comparison used for cookie signature verification,1,0.625
+CVE-2020-1953,indep,rc,uses a third-party library to parse YAML files which by default allows the instantiation of classes || did not change the default settings of this library,uses a third-party library to parse YAML files which by default allows the instantiation of classes if the YAML includes special statements || did not change the default settings of this library || Loading a YAML file from an untrusted source,1,0.684
+CVE-2021-31404,indep,av,timing attack,a timing attack,1,1.0
+CVE-2021-31404,indep,rc,Non-constant-time comparison of CSRF tokens,Non-constant-time comparison of CSRF tokens in UIDL request handler,1,0.667
+CVE-2022-45688,indep,av,crafted JSON or XML data,crafted JSON or XML data,1,1.0
+CVE-2009-1523,draft,av,directory traversal sequences in the URI,directory traversal sequences in the URI,1,1.0
+CVE-2012-6092,draft,av,the refresh parameter to PortfolioPublishServlet.java || debug logs || subscribe messages in webapp/websocket/chat.js,"(1) the refresh parameter to PortfolioPublishServlet.java (aka demo/portfolioPublish or Market Data Publisher), or vectors involving (2) debug logs or (3) subscribe messages in webapp/websocket/chat.js",1,0.522
+CVE-2014-3651,draft,av,a large value in the size parameter to auth/qrcode,a large value in the size parameter to auth/qrcode,1,1.0
+CVE-2015-1831,draft,av,unspecified vectors,unspecified vectors,1,1.0
+CVE-2015-5174,draft,av,"a /.. (slash dot dot) in a pathname used by a web application in a getResource, getResourceAsStream, or getResourcePaths call","a /.. (slash dot dot) in a pathname used by a web application in a getResource, getResourceAsStream, or getResourcePaths call",1,1.0
+CVE-2015-5253,draft,av,a crafted SAML response with a valid signed assertion,crafted SAML response with a valid signed assertion,1,1.0
+CVE-2015-5262,draft,av,unspecified vectors,unspecified vectors,1,1.0
+CVE-2015-5262,draft,rc,ignores the http.socket.timeout configuration setting during an SSL handshake,ignores the http.socket.timeout configuration setting during an SSL handshake,1,1.0
+CVE-2016-3081,draft,av,method: prefix,via method: prefix with Dynamic Method Invocation enabled,1,0.333
+CVE-2016-6798,draft,rc,uses an insecure SAX parser to validate the input string,uses an insecure SAX parser to validate the input string,1,1.0
+CVE-2016-6802,draft,av,use of a non-root servlet context path,leveraging use of a non-root servlet context path,1,0.857
+CVE-2016-8738,draft,av,vectors related to improper action name clean up,unspecified vectors,0,0.143
+CVE-2016-8738,draft,rc,improper action name clean up,improper action name clean up,1,1.0
+CVE-2017-1000487,draft,rc,does not correctly process the contents of double quoted strings,does not correctly process the contents of double quoted strings,1,1.0
+CVE-2017-15700,draft,av,the Sling login form,the Sling login form,1,1.0
+CVE-2017-15717,draft,rc,the way URLs are escaped and encoded,Improper escaping and encoding of URLs,0,0.6
+CVE-2017-18349,draft,av,a crafted JSON request,a crafted JSON request,1,1.0
+CVE-2017-7957,draft,rc,mishandles attempts to create an instance of the primitive type 'void' during unmarshalling,Mishandles attempts to create an instance of the primitive type 'void' during unmarshalling when a certain denyTypes workaround is not used,1,0.667
+CVE-2018-1000125,draft,av,a token with a valid header and body,Providing a JWT that lacks a valid signature to JWTDecoder.decode || an attacker crafting a token with a valid header and body and then requests it to be validated,1,0.308
+CVE-2018-1000632,draft,av,an attacker specifying attributes or elements in the XML document,tampering with XML documents through XML injection using addElement or addAttribute methods || an attacker specifying attributes or elements in the XML document,1,0.5
+CVE-2018-11758,draft,rc,XML parser processing XML External Entity (XXE) declarations included in XML,XML parser processing XML External Entity (XXE) declarations included in XML || XXE processing enabled in operations that require XML parsing,1,0.667
+CVE-2018-11771,draft,rc,can fail to return the correct EOF indication after the end of the stream has been reached,,0,0.0
+CVE-2018-12418,draft,rc,an infinite loop when handling corrupt RAR files,infinite loop when handling corrupt RAR files,1,1.0
+CVE-2018-1261,draft,av,a specially crafted zip archive,"using a specially crafted zip archive (affects other archives as well, bzip2, tar, xz, war, cpio, 7z) that holds path traversal filenames || Supplying a crafted filename containing directory traversal sequences (e.g., ../) during extraction",1,0.167
+CVE-2018-1263,draft,av,a specially crafted zip archive,"using a specially crafted zip archive (affects other archives as well, bzip2, tar, xz, war, cpio, 7z), that holds path traversal filenames. || Supplying a crafted filename containing directory traversal sequences (e.g., ../) during extraction",1,0.167
+CVE-2018-18240,draft,av,a command to java.lang.ProcessBuilder,a command to java.lang.ProcessBuilder,1,1.0
+CVE-2018-18240,draft,rc,does not use XStream's available protection mechanisms to restrict unmarshalling,the XstreamEngine component does not use XStream's available protection mechanisms to restrict unmarshalling,1,0.778
+CVE-2018-8010,draft,av,file/ftp/http protocols,"an XML external entity expansion (XXE) in Solr config files (solrconfig.xml, schema.xml, managed-schema) || Using Xinclude functionality provided in config files || using file/ftp/http protocols to read arbitrary local files from the Solr server or the internal network || using absolute URLs for external entities and Xincludes || Accessing config files through the APIs",1,0.143
+CVE-2019-12402,draft,rc,can get into an infinite loop when faced with specially crafted inputs,Flaw in the file name encoding algorithm used internally,0,0.0
+CVE-2019-12415,draft,av,XML External Entity (XXE) Processing,a specially crafted document,0,0.0
+CVE-2020-26217,draft,av,manipulating the processed input stream,Manipulating the processed input stream,1,1.0
+CVE-2021-23899,draft,rc,may emit closing SCRIPT tags and CDATA section delimiters,,0,0.0
+CVE-2021-27582,draft,rc,unsafe usage of the @ModelAttribute annotation during the OAuth authorization flow,Mass Assignment (Autobinding) implementation in OAuthConfirmationController.java || unsafe usage of the @ModelAttribute annotation during the OAuth authorization flow,1,0.538
+CVE-2021-31409,draft,av,submitting malicious email addresses,submitting malicious email addresses,1,1.0
+CVE-2021-31409,draft,rc,Unsafe validation RegEx,Unsafe validation RegEx in EmailValidator component,1,0.6
+CVE-2021-31684,draft,av,a crafted web request,a crafted web request,1,1.0
+CVE-2021-42392,draft,av,the H2 Console,"Passing a crafted JNDI driver name and a URL leading to a LDAP or RMI server || through various attack vectors, most notably through the H2 Console",1,0.125
