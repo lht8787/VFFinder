@@ -1,0 +1,14 @@
+# Phien ban da dung de tao ket qua (Python 3.10, conda env "vffinder")
+google-auth==2.62.2
+google-genai==2.33.0
+javalang==0.13.0
+nltk==3.10.4
+numpy==2.2.6
+pandas==2.3.3
+requests==2.34.2
+scikit-learn==1.7.2
+scipy==1.15.3
+sentence-transformers==6.3.0
+torch==2.14.1
+tqdm==4.70.1
+transformers==5.20.2
