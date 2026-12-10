@@ -1,0 +1,26 @@
+  return torch._C._cuda_getDeviceCount() > 0
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/all-MiniLM-L6-v2'.
+Dong VF: 62 | CVE: 60 | phuong phap: ['direct', 'picl', 'gold', 'full'] | sim=minilm fields=name,vars,strings,comments,caller,inlined
+Dong co ten lop goi y trong mo ta: 39 / 62
+Kho ham: 158037 ham / 59 jar | tu vung (stem): 11900
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 2337.38it/s]
+
+=== KET QUA === (ties=pessimistic, priority=bat, fallback=full; A&R rong -> fallback: {'gold': 9})
+phuong phap theta   n   Top1   Top3   Top5  Top10    MRR  trungvi
+direct      0.70  62  25.8%  41.9%  46.8%  58.1%  0.357        7 *
+picl        0.70  62  21.0%  30.6%  37.1%  45.2%  0.287       17 *
+gold        0.70  62  12.9%  21.0%  27.4%  37.1%  0.205       20 *
+full        0.70  62  22.6%  32.3%  45.2%  58.1%  0.326        8 *
+
+CI 95% bootstrap (theta=0.7):
+  direct     Top10 58.1% [45.2%, 71.0%] | MRR 0.357 [0.256, 0.480]
+  picl       Top10 45.2% [33.9%, 56.5%] | MRR 0.287 [0.203, 0.383]
+  gold       Top10 37.1% [24.2%, 48.4%] | MRR 0.205 [0.136, 0.289]
+  full       Top10 58.1% [43.5%, 71.0%] | MRR 0.326 [0.234, 0.433]
+
+Dap an theo muc khop: {'exact': 60, 'relaxed': 2}
+Chan doan (theta chinh): GT trong DS uu tien | co DS uu tien | top10 khi GT trong/ngoai uu tien | GT diem 0
+  direct   23/62 | co DS: 26 (co trung vi 17) | 19/23 / 17/39 | 3
+  picl     23/62 | co DS: 26 (co trung vi 17) | 17/23 / 11/39 | 10
+  gold     23/62 | co DS: 26 (co trung vi 17) | 15/23 / 8/39 | 17
+  full     23/62 | co DS: 26 (co trung vi 17) | 19/23 / 17/39 | 4

@@ -34,6 +34,7 @@ ap.add_argument("--soft-prio", action="store_true", help="bonus: tang uu tien 2 
 ap.add_argument("--hybrid", type=float, default=0.0, help="bonus: truy van = MO TA DAY DU, thuc the thuoc A&R duoc nhan trong so (1+HYBRID)");
 ap.add_argument("--no-idf", action="store_true", help="ablation RQ4-iv: bo trong so IDF (chi dung tan suat tu)");
 ap.add_argument("--no-priority", action="store_true"); ap.add_argument("--fallback", choices=["full", "none"], default="full")
+ap.add_argument("--mask-class", action="store_true", help="kich ban: xoa ten lop khoi truy van + tat danh sach uu tien")
 ap.add_argument("--ties", choices=["pessimistic", "average", "optimistic"], default="pessimistic")
 ap.add_argument("--common", action="store_true", help="chi danh gia tren CVE co mat o MOI phuong phap")
 ap.add_argument("--boot", type=int, default=2000); ap.add_argument("--seed", type=int, default=7); ap.add_argument("--tag", default="run")
@@ -66,6 +67,12 @@ def class_cands(desc):
     for m in re.finditer(r"\b([A-Z]\w*)[.#][a-z]\w*\s*\(", desc):
         c.add(m.group(1))
     return c
+
+
+def mask_text(t, cands):
+    for c in sorted(cands, key=len, reverse=True):
+        t = re.sub(r"(?<![A-Za-z0-9])" + re.escape(c) + r"(?![A-Za-z0-9])", " ", t)
+    return t
 
 
 def simple_type(t):
@@ -122,6 +129,8 @@ if a.common:
         cves_ok &= set(d)
 rows = [r for r in rows if r["cve"] in cves_ok]
 print(f"Dong VF: {len(rows)} | CVE: {len({r['cve'] for r in rows})} | phuong phap: {list(methods)} | sim={a.sim} fields={a.fields}")
+
+print("Dong co ten lop goi y trong mo ta:", sum(1 for r in rows if class_cands(r["description"])), "/", len(rows))
 
 # IDF tren mo ta day du
 df = Counter()
@@ -211,15 +220,17 @@ for r in rows:
         for i, f in enumerate(fs):
             if prio[i] == 0 and len(f["clsT"]) >= 2 and all(stem(w) in dst for w in f["clsT"]):
                 prio[i] = 1
-    if a.no_priority:
+    if a.no_priority or a.mask_class:
         prio[:] = 0
     for mname, mdata in methods.items():
         if r["cve"] not in mdata:
             continue
         text = mdata[r["cve"]]
+        if a.mask_class:
+            text = mask_text(text, cands)
         if not words(text):
             fallbacks[mname] += 1
-            text = r["description"] if a.fallback == "full" else ""
+            text = (mask_text(r["description"], cands) if a.mask_class else r["description"]) if a.fallback == "full" else ""
         tf = Counter(stem(w) for w in words(text))
         if a.hybrid > 0:
             tfd = Counter(stem(w) for w in words(r["description"]))
