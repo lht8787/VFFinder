@@ -43,3 +43,8 @@ python repro/phase4/51_paired_rank.py --ranks repro/phase4/data/ranks_emb_all.cs
 echo; echo "=== [6] Mo rong len 87 CVE (nhan vang day du) ==="
 python repro/phase4/51_paired_rank.py --ranks repro/phase4/data_g87/ranks_G87.csv --theta 0.7 --boot 2000 --seed 7 \
   --cmp "picl>gold" --cmp "full>gold" --cmp "picl>full"
+
+echo; echo "=== [7] Kich ban che ten lop (62 dong, theta=0.7) ==="
+python repro/phase4/51_paired_rank.py --ranks repro/phase4/data_maskclass/ranks_merged.csv --theta 0.7 --boot 2000 --seed 7 \
+  --cmp "direct>mask_direct" --cmp "full>mask_full" --cmp "picl>mask_picl" --cmp "gold>mask_gold" \
+  --cmp "mask_full>mask_picl" --cmp "mask_direct>mask_picl"
