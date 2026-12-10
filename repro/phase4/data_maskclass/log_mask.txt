@@ -1,0 +1,23 @@
+Dong VF: 62 | CVE: 60 | phuong phap: ['direct', 'picl', 'gold', 'full'] | sim=minilm fields=name,vars,strings,comments,caller,inlined
+Dong co ten lop goi y trong mo ta: 39 / 62
+Kho ham: 158037 ham / 59 jar | tu vung (stem): 11900
+
+=== KET QUA === (ties=pessimistic, priority=bat, fallback=full; A&R rong -> fallback: {'gold': 9})
+phuong phap theta   n   Top1   Top3   Top5  Top10    MRR  trungvi
+direct      0.70  62  14.5%  35.5%  37.1%  46.8%  0.257       20 *
+picl        0.70  62  11.3%  25.8%  30.6%  32.3%  0.198       37 *
+gold        0.70  62   6.5%  16.1%  19.4%  25.8%  0.133      132 *
+full        0.70  62  11.3%  25.8%  30.6%  40.3%  0.210       46 *
+
+CI 95% bootstrap (theta=0.7):
+  direct     Top10 46.8% [33.9%, 58.1%] | MRR 0.257 [0.178, 0.350]
+  picl       Top10 32.3% [21.0%, 45.2%] | MRR 0.198 [0.128, 0.285]
+  gold       Top10 25.8% [14.5%, 37.1%] | MRR 0.133 [0.067, 0.210]
+  full       Top10 40.3% [29.0%, 53.2%] | MRR 0.210 [0.128, 0.299]
+
+Dap an theo muc khop: {'exact': 60, 'relaxed': 2}
+Chan doan (theta chinh): GT trong DS uu tien | co DS uu tien | top10 khi GT trong/ngoai uu tien | GT diem 0
+  direct   0/62 | co DS: 0 (co trung vi 0) | 0/0 / 29/62 | 3
+  picl     0/62 | co DS: 0 (co trung vi 0) | 0/0 / 20/62 | 11
+  gold     0/62 | co DS: 0 (co trung vi 0) | 0/0 / 16/62 | 18
+  full     0/62 | co DS: 0 (co trung vi 0) | 0/0 / 25/62 | 5
