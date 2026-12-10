@@ -35,6 +35,8 @@ ap.add_argument("--hybrid", type=float, default=0.0, help="bonus: truy van = MO 
 ap.add_argument("--no-idf", action="store_true", help="ablation RQ4-iv: bo trong so IDF (chi dung tan suat tu)");
 ap.add_argument("--no-priority", action="store_true"); ap.add_argument("--fallback", choices=["full", "none"], default="full")
 ap.add_argument("--mask-class", action="store_true", help="kich ban: xoa ten lop khoi truy van + tat danh sach uu tien")
+ap.add_argument("--len-match", default="", help="SRC:REF -> them phuong phap SRC cat ngan bang so tu cua REF (first-n va random-n)")
+ap.add_argument("--len-seeds", default="7,11,12")
 ap.add_argument("--ties", choices=["pessimistic", "average", "optimistic"], default="pessimistic")
 ap.add_argument("--common", action="store_true", help="chi danh gia tren CVE co mat o MOI phuong phap")
 ap.add_argument("--boot", type=int, default=2000); ap.add_argument("--seed", type=int, default=7); ap.add_argument("--tag", default="run")
@@ -121,6 +123,24 @@ if a.gold_csv:
     methods["gold"] = g
 if a.full:
     methods["full"] = dict(desc)
+if a.len_match:
+    src, ref = a.len_match.split(":")
+    nref = {c: len(words(t)) for c, t in methods[ref].items()}
+    for tg, sd in [("first", None)] + [("r" + x, int(x)) for x in a.len_seeds.split(",")]:
+        d = {}
+        for c, t in methods[src].items():
+            if c not in nref:
+                continue
+            ws = words(t); n = 0 if nref[c] == 0 else min(nref[c], len(ws))
+            if n == 0:
+                d[c] = ""                      # REF rong -> giong REF: roi ve mo ta day du
+            elif sd is None:
+                d[c] = " ".join(ws[:n])
+            else:
+                idx = sorted(random.Random(f"{sd}-{c}").sample(range(len(ws)), n)); d[c] = " ".join(ws[i] for i in idx)
+        methods[f"{src}L{tg}"] = d
+        ln = lambda dd: sum(len(words(v)) for v in dd.values()) / max(1, len(dd))
+        print(f"[len-match] {src}L{tg}: {ln(d):.1f} tu/CVE (goc {src} {ln({c: methods[src][c] for c in d}):.1f}, {ref} {ln({c: methods[ref][c] for c in d}):.1f})")
 if not methods:
     sys.exit("Can it nhat mot nguon: --pred / --gold-csv / --full")
 cves_ok = set(desc)

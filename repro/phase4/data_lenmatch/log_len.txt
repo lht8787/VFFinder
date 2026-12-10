@@ -1,0 +1,42 @@
+  return torch._C._cuda_getDeviceCount() > 0
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'sentence-transformers/all-MiniLM-L6-v2'.
+[len-match] directLfirst: 13.2 tu/CVE (goc direct 28.9, picl 13.3)
+[len-match] directLr7: 13.2 tu/CVE (goc direct 28.9, picl 13.3)
+[len-match] directLr11: 13.2 tu/CVE (goc direct 28.9, picl 13.3)
+[len-match] directLr12: 13.2 tu/CVE (goc direct 28.9, picl 13.3)
+Dong VF: 62 | CVE: 60 | phuong phap: ['direct', 'picl', 'gold', 'full', 'directLfirst', 'directLr7', 'directLr11', 'directLr12'] | sim=minilm fields=name,vars,strings,comments,caller,inlined
+Dong co ten lop goi y trong mo ta: 39 / 62
+Kho ham: 158037 ham / 59 jar | tu vung (stem): 11900
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1843.23it/s]
+
+=== KET QUA === (ties=pessimistic, priority=bat, fallback=full; A&R rong -> fallback: {'gold': 9})
+phuong phap theta   n   Top1   Top3   Top5  Top10    MRR  trungvi
+direct      0.70  62  25.8%  41.9%  46.8%  58.1%  0.357        7 *
+picl        0.70  62  21.0%  30.6%  37.1%  45.2%  0.287       17 *
+gold        0.70  62  12.9%  21.0%  27.4%  37.1%  0.205       20 *
+full        0.70  62  22.6%  32.3%  45.2%  58.1%  0.326        8 *
+directLfirst  0.70  62  16.1%  29.0%  33.9%  43.5%  0.254       19 *
+directLr7   0.70  62  17.7%  25.8%  32.3%  41.9%  0.247       25 *
+directLr11  0.70  62  19.4%  30.6%  38.7%  50.0%  0.284       12 *
+directLr12  0.70  62  16.1%  27.4%  33.9%  46.8%  0.255       14 *
+
+CI 95% bootstrap (theta=0.7):
+  direct     Top10 58.1% [45.2%, 71.0%] | MRR 0.357 [0.256, 0.480]
+  picl       Top10 45.2% [33.9%, 56.5%] | MRR 0.287 [0.203, 0.383]
+  gold       Top10 37.1% [24.2%, 48.4%] | MRR 0.205 [0.136, 0.289]
+  full       Top10 58.1% [43.5%, 71.0%] | MRR 0.326 [0.234, 0.433]
+  directLfirst Top10 43.5% [30.6%, 53.2%] | MRR 0.254 [0.172, 0.335]
+  directLr7  Top10 41.9% [27.4%, 53.2%] | MRR 0.247 [0.164, 0.333]
+  directLr11 Top10 50.0% [38.7%, 62.9%] | MRR 0.284 [0.190, 0.383]
+  directLr12 Top10 46.8% [33.9%, 59.7%] | MRR 0.255 [0.181, 0.354]
+
+Dap an theo muc khop: {'exact': 60, 'relaxed': 2}
+Chan doan (theta chinh): GT trong DS uu tien | co DS uu tien | top10 khi GT trong/ngoai uu tien | GT diem 0
+  direct   23/62 | co DS: 26 (co trung vi 17) | 19/23 / 17/39 | 3
+  picl     23/62 | co DS: 26 (co trung vi 17) | 17/23 / 11/39 | 10
+  gold     23/62 | co DS: 26 (co trung vi 17) | 15/23 / 8/39 | 17
+  full     23/62 | co DS: 26 (co trung vi 17) | 19/23 / 17/39 | 4
+  directLfirst 23/62 | co DS: 26 (co trung vi 17) | 17/23 / 10/39 | 8
+  directLr7 23/62 | co DS: 26 (co trung vi 17) | 18/23 / 8/39 | 8
+  directLr11 23/62 | co DS: 26 (co trung vi 17) | 19/23 / 12/39 | 9
+  directLr12 23/62 | co DS: 26 (co trung vi 17) | 17/23 / 12/39 | 9
