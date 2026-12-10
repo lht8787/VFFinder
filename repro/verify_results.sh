@@ -48,3 +48,8 @@ echo; echo "=== [7] Kich ban che ten lop (62 dong, theta=0.7) ==="
 python repro/phase4/51_paired_rank.py --ranks repro/phase4/data_maskclass/ranks_merged.csv --theta 0.7 --boot 2000 --seed 7 \
   --cmp "direct>mask_direct" --cmp "full>mask_full" --cmp "picl>mask_picl" --cmp "gold>mask_gold" \
   --cmp "mask_full>mask_picl" --cmp "mask_direct>mask_picl"
+
+echo; echo "=== [8] Huong D: cat query direct ve cung do dai voi P-ICL (62 dong, theta=0.7) ==="
+python repro/phase4/51_paired_rank.py --ranks repro/phase4/data_lenmatch/ranks_len.csv --theta 0.7 --boot 2000 --seed 7 \
+  --cmp "direct>directLfirst" --cmp "direct>directLr7" --cmp "direct>directLr11" --cmp "direct>directLr12" \
+  --cmp "directLfirst>picl" --cmp "directLr7>picl" --cmp "directLr11>picl" --cmp "directLr12>picl"
