@@ -53,3 +53,8 @@ echo; echo "=== [8] Huong D: cat query direct ve cung do dai voi P-ICL (62 dong,
 python repro/phase4/51_paired_rank.py --ranks repro/phase4/data_lenmatch/ranks_len.csv --theta 0.7 --boot 2000 --seed 7 \
   --cmp "direct>directLfirst" --cmp "direct>directLr7" --cmp "direct>directLr11" --cmp "direct>directLr12" \
   --cmp "directLfirst>picl" --cmp "directLr7>picl" --cmp "directLr11>picl" --cmp "directLr12>picl"
+
+echo; echo "##### [9] Baseline FuncVerb thich nghi (ranks_fv.csv sinh o env fvn; xem repro/phase4/run_funcverb.sh) #####"
+python repro/phase4/51_paired_rank.py --ranks repro/phase4/data_funcverb/ranks_merged.csv --theta 0.7 --boot 2000 --seed 7 \
+  --cmp "direct>funcverb" --cmp "direct>funcverb_c" --cmp "picl>funcverb" --cmp "picl>funcverb_c" \
+  --cmp "full>funcverb_c" --cmp "funcverb_c>funcverb" 2>&1
